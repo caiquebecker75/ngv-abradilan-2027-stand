@@ -142,6 +142,11 @@
 .ar-passos em{font-style:normal;font-weight:700;color:var(--vm)}
 .s-ar .visor{position:absolute;left:720px;right:80px;top:110px;bottom:80px;background:radial-gradient(ellipse at 50% 60%,#2C2C35 0%,#141418 78%);border:2px solid var(--ink);overflow:hidden}
 .s-ar .visor .mv{position:absolute;inset:0;width:100%;height:100%;background:transparent;--poster-color:transparent;--progress-bar-color:var(--am)}
+/* no PDF não há 3D: entra o pôster do mesmo enquadramento */
+.s-ar .visor .mv-poster{display:none;position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+html.pdf .s-ar .visor .mv{display:none}
+html.pdf .s-ar .visor .mv-poster{display:block}
+html.pdf .s-ar .visor .cta{display:none}
 .s-ar .qr-ar{position:absolute;right:16px;bottom:16px;display:flex;gap:14px;align-items:center;background:#fff;border:2px solid var(--ink);padding:8px 16px 8px 8px;text-decoration:none;color:var(--ink);z-index:3;box-shadow:8px 8px 0 var(--vm)}
 .s-ar .qr-ar img{width:132px;height:132px;display:block}
 .s-ar .qr-ar b{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;line-height:1.45}
