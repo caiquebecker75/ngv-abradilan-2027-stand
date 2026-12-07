@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stand NGV Ecossistema · Abradilan Conexão Farma 2027</title>
+<meta name="description" content="Apresentação do stand NGV Ecossistema para a Abradilan Conexão Farma 2027, com renders e o stand em 3D e realidade aumentada.">
+<meta property="og:title" content="Stand NGV Ecossistema · Abradilan Conexão Farma 2027">
+<meta property="og:image" content="https://caiquebecker75.github.io/ngv-abradilan-2027-stand/renders/01-perspectiva-frente-esquerda.jpg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400..700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<style>
+html,body{margin:0;background:#0B0B0E}
+html{scroll-snap-type:y mandatory;scroll-behavior:smooth}
+.quadro{position:relative;margin:0 auto;overflow:hidden;scroll-snap-align:center;width:calc(1920px*var(--s,.5));height:calc(1080px*var(--s,.5))}
+.quadro + .quadro{margin-top:var(--gap,0px)}
+.quadro > section{position:absolute;left:0;top:0;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;transform:scale(var(--s,.5));transform-origin:0 0}
+.quadro > section *{box-sizing:border-box}
+.barra{position:fixed;right:16px;bottom:16px;display:flex;gap:8px;z-index:5}
+.barra a{font:600 15px Inter,Arial,sans-serif;text-decoration:none;border-radius:999px;padding:11px 18px;min-height:44px;display:inline-flex;align-items:center;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.barra .p{background:#E8501E;color:#1A0E08}
+.barra .s{background:#1B1B22;color:#F3F1EE;border:1px solid #2E2E38}
+a:focus-visible{outline:3px solid #E8501E;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
+/* deck */
+:root{--bg:#121217;--bg2:#1B1B22;--ink:#F3F1EE;--soft:#B9B6B2;--acc:#E8501E;--accink:#1A0E08;--line:#2E2E38}
+section{padding:128px;background:var(--bg);color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:28px;line-height:1.4}
+section h1{font-family:'Sora',Arial,sans-serif;font-weight:600;font-size:96px;line-height:1.05;margin:0;color:var(--ink)}
+section h2{font-family:'Sora',Arial,sans-serif;font-weight:600;font-size:64px;line-height:1.08;margin:0;color:var(--ink)}
+section h3{font-family:'Sora',Arial,sans-serif;font-weight:600;font-size:40px;line-height:1.15;margin:0;color:var(--ink)}
+section p{margin:0;font-size:28px;color:var(--soft)}
+.eyebrow{font-size:24px;font-weight:600;color:var(--acc);margin:0 0 20px}
+.small{font-size:24px;color:var(--soft)}
+
+/* foto de ponta a ponta com legenda sobre um degradê escuro */
+.bleed{padding:0}
+.bleed .foto{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover}
+.bleed .sombra{position:absolute;left:0;top:660px;width:1920px;height:420px;background:linear-gradient(180deg,rgba(18,18,23,0) 0%,rgba(18,18,23,.94) 78%)}
+.bleed .legenda{position:absolute;left:128px;top:864px;width:1500px}
+.bleed .legenda h3{margin-bottom:10px}
+.bleed .legenda p{color:#D9D6D2}
+
+/* capa */
+.capa .sombra{top:520px;height:560px}
+.capa .titulo{position:absolute;left:128px;top:704px;width:1500px}
+.capa .titulo p{font-size:32px;color:#E4E1DD;margin-top:16px}
+.capa .titulo .small{margin-top:24px}
+
+/* números com foto à direita */
+.numeros .foto-dir{position:absolute;left:1000px;top:0;width:920px;height:1080px;object-fit:cover}
+.numeros .texto{width:780px}
+.numeros h2{margin-bottom:56px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:48px 40px}
+.stat .num{font-family:'Sora',Arial,sans-serif;font-weight:600;font-size:64px;line-height:1.05;color:var(--ink);white-space:nowrap}
+.stat .lab{font-size:24px;color:var(--soft);margin-top:8px}
+
+/* duas fotos lado a lado */
+.dupla h2{margin-bottom:48px}
+.fotos2{display:flex;gap:32px}
+.fotos2 .item{width:816px}
+.fotos2 img{width:816px;height:459px;object-fit:cover;border-radius:12px}
+.fotos2 p{margin-top:20px;font-size:24px}
+
+/* planta com marcadores numerados */
+.planta{padding:128px 128px 128px 96px}
+.planta .mapa{position:absolute;left:96px;top:120px;width:1205px;height:760px}
+.planta .mapa img{width:1205px;height:760px;border-radius:12px}
+.planta .pin{position:absolute;width:52px;height:52px;border-radius:26px;background:var(--acc);color:var(--accink);font-family:'Sora',Arial,sans-serif;font-weight:700;font-size:26px;line-height:52px;text-align:center}
+.planta .frente{position:absolute;left:96px;top:900px;width:1205px;text-align:center;font-size:24px;color:var(--soft)}
+.planta .lado{position:absolute;left:1360px;top:120px;width:440px}
+.planta .lado h2{font-size:56px;margin-bottom:36px}
+.legenda-num{display:flex;flex-direction:column;gap:14px}
+.legenda-num .li{display:flex;gap:16px;align-items:baseline}
+.legenda-num .n{font-family:'Sora',Arial,sans-serif;font-weight:700;font-size:24px;color:var(--acc);width:28px;flex:none}
+.legenda-num .t{font-size:24px;color:var(--ink)}
+
+/* foto grande à direita com texto à esquerda */
+.lado-foto .foto-dir{position:absolute;left:760px;top:0;width:1160px;height:1080px;object-fit:cover}
+.lado-foto .texto{width:540px}
+.lado-foto h2{font-size:56px;margin-bottom:32px}
+.lado-foto p{margin-bottom:24px}
+
+/* cartões dos elementos */
+.elementos{background:var(--bg2)}
+.elementos h2{margin-bottom:56px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:36px 40px}
+.card h3{margin-bottom:12px}
+.card .dado{font-family:'Sora',Arial,sans-serif;font-weight:600;font-size:28px;color:var(--acc);margin-bottom:10px}
+.card p{font-size:24px}
+
+/* RA: lâmina de destaque em laranja */
+.ra{background:var(--acc);color:var(--accink)}
+.ra h2{color:var(--accink);font-size:72px;width:1300px;margin-bottom:56px}
+.ra .passos{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.ra .passo .n{font-family:'Sora',Arial,sans-serif;font-weight:700;font-size:72px;line-height:1;color:var(--accink)}
+.ra .passo p{color:var(--accink);font-size:28px;margin-top:16px}
+.ra .link{margin-top:72px;font-size:28px;color:var(--accink)}
+.ra .link a{color:var(--accink);font-weight:600}
+.ra aside{margin-top:28px;font-size:22px;color:var(--accink);opacity:.8;width:1300px}
+
+/* encerramento */
+.fecho{background:var(--bg2);display:flex;flex-direction:column;justify-content:center}
+.fecho h1{margin-bottom:24px}
+.fecho p{font-size:32px}
+.fecho .small{margin-top:48px}
+
+/* chegada suave das legendas e títulos */
+@keyframes sobe{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.bleed .legenda,.capa .titulo{animation:sobe .7s ease-out .15s both}
+.stats .stat{animation:sobe .6s ease-out both}
+.stats .stat:nth-child(2){animation-delay:.1s}.stats .stat:nth-child(3){animation-delay:.2s}.stats .stat:nth-child(4){animation-delay:.3s}
+
+</style>
+</head>
+<body>
+<main>
+<div class="quadro"><section id="cover" class="bleed capa" data-transition="fade">
+<img class="foto" src="renders/02-perspectiva-frente-direita.jpg" alt="Perspectiva do stand NGV Ecossistema pelo corredor da frente, lado direito, com o anel suspenso em degradê, o balcão NGV e a bancada">
+<div class="sombra"></div>
+<div class="titulo">
+<h1>Stand NGV Ecossistema</h1>
+<p>Abradilan Conexão Farma 2027 · ilha de ponta de 8 x 5 m</p>
+<p class="small">Apresentação do projeto · dezembro de 2026</p>
+</div>
+<aside>Abertura. O stand é uma ilha de 40 m² com três lados abertos. O anel em degradê é o elemento que identifica a NGV de longe.</aside>
+</section></div>
+<div class="quadro"><section id="numeros" class="numeros">
+<img class="foto-dir" src="renders/04-aerea.jpg" alt="Vista aérea do stand: anel elíptico suspenso sobre o lounge, parede de fundo preta, depósito com painel de LED e balcão na esquina">
+<div class="texto">
+<p class="eyebrow">O stand em números</p>
+<h2>Uma ilha aberta para três corredores</h2>
+<div class="stats">
+<div class="stat"><p class="num">8 x 5 m</p><p class="lab">40 m² em ilha de ponta</p></div>
+<div class="stat"><p class="num">3 lados</p><p class="lab">abertos: frente e as duas laterais</p></div>
+<div class="stat"><p class="num">2,98 m</p><p class="lab">altura máxima, no topo do anel</p></div>
+<div class="stat"><p class="num">2 x 1 m</p><p class="lab">painel de LED com vídeo institucional</p></div>
+</div>
+</div>
+</section></div>
+<div class="quadro"><section id="frente-esq" class="bleed" data-transition="fade">
+<img class="foto" src="renders/01-perspectiva-frente-esquerda.jpg" alt="Perspectiva do stand pelo corredor da frente, lado esquerdo: parede preta com o logo Brazmix, displays das marcas, depósito laranja com painel de LED e lounge com puffs">
+<div class="sombra"></div>
+<div class="legenda">
+<h3>Perspectiva pela frente, lado esquerdo</h3>
+<p>Parede de fundo preta com o Brazmix e os displays das marcas; o depósito laranja leva o painel de LED na face da frente.</p>
+</div>
+</section></div>
+<div class="quadro"><section id="frontal" class="bleed" data-transition="fade">
+<img class="foto" src="renders/03-frontal.jpg" alt="Vista frontal do stand com o anel em degradê e o logo NGV Ecossistema ao centro, displays à esquerda, painel de LED, bancada à direita e balcão NGV na esquina">
+<div class="sombra"></div>
+<div class="legenda">
+<h3>Vista frontal</h3>
+<p>O anel em degradê identifica o stand de longe, com o logo NGV Ecossistema voltado para o corredor principal.</p>
+</div>
+</section></div>
+<div class="quadro"><section id="laterais" class="dupla">
+<h2>Pelos corredores laterais</h2>
+<div class="fotos2">
+<div class="item">
+<img src="renders/05-lateral-esquerda.jpg" alt="Vista pelo corredor esquerdo: displays das marcas junto à parede, porta do depósito laranja e lounge com mesas e puffs">
+<p>Corredor esquerdo: displays, porta do depósito e lounge.</p>
+</div>
+<div class="item">
+<img src="renders/06-lateral-direita.jpg" alt="Vista pelo corredor direito: balcão NGV na esquina, puffs em arco, bancada em L com banquetas e os logos NGD4 e NGV Educação na parede">
+<p>Corredor direito: balcão de recepção, puffs em arco e bancada.</p>
+</div>
+</div>
+</section></div>
+<div class="quadro"><section id="planta" class="planta">
+<div class="mapa">
+<img src="renders/07-planta-recorte.jpg" alt="Planta do stand vista de cima: displays e depósito ao fundo, bancada em L à direita, mesas e puffs no centro, puffs em arco, roleta e balcão na frente">
+<div class="pin" style="left:155px;top:43px">1</div>
+<div class="pin" style="left:492px;top:121px">2</div>
+<div class="pin" style="left:492px;top:255px">3</div>
+<div class="pin" style="left:881px;top:26px">4</div>
+<div class="pin" style="left:129px;top:328px">5</div>
+<div class="pin" style="left:967px;top:363px">6</div>
+<div class="pin" style="left:876px;top:674px">7</div>
+<div class="pin" style="left:1036px;top:674px">8</div>
+</div>
+<p class="frente">Frente do stand: corredor principal</p>
+<div class="lado">
+<p class="eyebrow">Layout</p>
+<h2>Planta do stand</h2>
+<div class="legenda-num">
+<div class="li"><p class="n">1</p><p class="t">Displays das marcas e logo Brazmix</p></div>
+<div class="li"><p class="n">2</p><p class="t">Depósito com estante e geladeira</p></div>
+<div class="li"><p class="n">3</p><p class="t">Painel de LED 2 x 1 m</p></div>
+<div class="li"><p class="n">4</p><p class="t">Bancada em L com café e banquetas</p></div>
+<div class="li"><p class="n">5</p><p class="t">Mesas bistrô com puffs</p></div>
+<div class="li"><p class="n">6</p><p class="t">Lounges com puff em arco</p></div>
+<div class="li"><p class="n">7</p><p class="t">Roleta de prêmios</p></div>
+<div class="li"><p class="n">8</p><p class="t">Balcão de recepção NGV</p></div>
+</div>
+</div>
+</section></div>
+<div class="quadro"><section id="parede" class="lado-foto">
+<img class="foto-dir" src="renders/09-parede-brazmix.jpg" alt="Parede de fundo preta com o logo Brazmix em relevo sobre os displays Savedent, Bellafio, De Llares e Códice, ao lado do depósito laranja">
+<div class="texto">
+<p class="eyebrow">Parede de fundo</p>
+<h2>Preta atrás do Brazmix</h2>
+<p>A parede segue preta na área dos displays, como a cliente aprovou. A onda laranja da marca passa pelo depósito e leva o olhar até o painel de LED.</p>
+<p>Logo Brazmix em relevo acima dos displays Savedent, Bellafio, De Llares e Códice.</p>
+</div>
+</section></div>
+<div class="quadro"><section id="painel" class="lado-foto">
+<img class="foto-dir" src="renders/11-deposito-e-painel.jpg" alt="Depósito laranja com o painel de LED de 2 x 1 m na face da frente, moldura em neon laranja, ao lado dos displays e acima das mesas do lounge">
+<div class="texto">
+<p class="eyebrow">Painel de LED</p>
+<h2>Vídeo institucional na frente do depósito</h2>
+<p>Painel de 2,00 x 1,00 m com moldura em neon laranja, visível do corredor da frente e do lounge.</p>
+<p>O conteúdo é o vídeo institucional da NGV. A imagem no painel é só ilustrativa.</p>
+</div>
+</section></div>
+<div class="quadro"><section id="lounge" class="bleed" data-transition="fade">
+<img class="foto" src="renders/08-lounge-e-painel.jpg" alt="Lounge do stand com mesas bistrô pretas e puffs laranja, com os displays, o painel de LED e a bancada ao fundo, sob o anel">
+<div class="sombra"></div>
+<div class="legenda">
+<h3>Lounge</h3>
+<p>Mesas bistrô e puffs laranja, com puffs em arco nos cantos para conversas mais longas.</p>
+</div>
+</section></div>
+<div class="quadro"><section id="bancada" class="bleed" data-transition="fade">
+<img class="foto" src="renders/10-bancada.jpg" alt="Bancada em L com tampo laranja, ponto de café e três banquetas brancas, com os logos NGD4 e NGV Educação em relevo na parede">
+<div class="sombra"></div>
+<div class="legenda">
+<h3>Bancada e café</h3>
+<p>Bancada em L com tampo laranja e LED laranja por baixo; acima, os logos NGD4 e NGV Educação em relevo.</p>
+</div>
+</section></div>
+<div class="quadro"><section id="elementos" class="elementos">
+<p class="eyebrow">Elementos de marca</p>
+<h2>O que leva a NGV para o corredor</h2>
+<div class="cards">
+<div class="card"><h3>Anel suspenso</h3><p class="dado">7,92 x 4,74 m · topo a 2,98 m</p><p>Faixa de 40 cm com o degradê da marca e LED azul por baixo, com três logos NGV Ecossistema.</p></div>
+<div class="card"><h3>Logos em relevo</h3><p class="dado">7 logos</p><p>Três no anel, um no balcão e, na parede, NGV Educação, NGD4 e Brazmix.</p></div>
+<div class="card"><h3>Painel de LED</h3><p class="dado">2,00 x 1,00 m</p><p>Vídeo institucional da NGV na frente do depósito, com moldura em neon laranja.</p></div>
+<div class="card"><h3>Luz</h3><p class="dado">LED laranja e azul</p><p>Projetores na parede, LED laranja sob a bancada e no balcão, LED azul no anel.</p></div>
+</div>
+</section></div>
+<div class="quadro"><section id="ra" class="ra">
+<p class="eyebrow" style="color:#1A0E08">Realidade aumentada</p>
+<h2>Veja o stand em 3D e no tamanho real, no seu espaço</h2>
+<div class="passos">
+<div class="passo"><p class="n">1</p><p>Abra a página 3D do stand no celular ou no computador.</p></div>
+<div class="passo"><p class="n">2</p><p>No celular, toque em “Ver em realidade aumentada”.</p></div>
+<div class="passo"><p class="n">3</p><p>Aponte para o chão e toque: o stand aparece em 8 x 5 m. Com dois dedos ele vira maquete.</p></div>
+</div>
+<p class="link">Página 3D e RA: <a href="3d/">caiquebecker75.github.io/ngv-abradilan-2027-stand/3d</a></p>
+<aside>Funciona no iPhone e no iPad (AR Quick Look) e no Android (visualizador do Google). No computador, dá para girar o stand e escolher vistas prontas.</aside>
+</section></div>
+<div class="quadro"><section id="fecho" class="fecho">
+<h1>Stand NGV Ecossistema</h1>
+<p>Abradilan Conexão Farma 2027</p>
+<p class="small">Projeto 75 LAB · revisão R02 · dezembro de 2026</p>
+</section></div>
+</main>
+<nav class="barra" aria-label="Atalhos">
+<a class="s" href="NGV-Abradilan-2027-renders.zip" download>Baixar renders</a>
+<a class="p" href="3d/">Ver em 3D e RA</a>
+</nav>
+<script>
+(() => {
+  const r = document.documentElement, qs = [...document.querySelectorAll('.quadro')];
+  function ajusta() {
+    const s = Math.min(innerWidth / 1920, innerHeight / 1080);
+    r.style.setProperty('--s', s);
+    r.style.setProperty('--gap', innerWidth < innerHeight ? '12px' : Math.max(0, innerHeight - 1080 * s) + 'px');
+  }
+  ajusta(); addEventListener('resize', ajusta);
+  function atual() {
+    const m = innerHeight / 2; let i = 0, d = 1e9;
+    qs.forEach((q, k) => { const b = q.getBoundingClientRect(), c = Math.abs(b.top + b.height / 2 - m); if (c < d) { d = c; i = k; } });
+    return i;
+  }
+  addEventListener('keydown', e => {
+    const prox = ['ArrowDown', 'ArrowRight', 'PageDown', ' '].includes(e.key), ant = ['ArrowUp', 'ArrowLeft', 'PageUp'].includes(e.key);
+    if (!prox && !ant) return;
+    e.preventDefault();
+    const i = Math.max(0, Math.min(qs.length - 1, atual() + (prox ? 1 : -1)));
+    qs[i].scrollIntoView({block: 'center'});
+  });
+})();
+</script>
+</body>
+</html>

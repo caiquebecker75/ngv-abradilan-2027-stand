@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stand NGV Ecossistema em 3D e RA</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE: apresentação de stand para cliente, direta, sem enfeite.
+   IDEA: um mostruário de feira: o stand inteiro sobre o piso, girando, e a pessoa leva para o próprio espaço.
+   PICTURE: o próprio modelo 3D ocupando a maior parte da tela.
+   COLOUR and TYPE: grafite escuro do stand, laranja NGV #E8501E como único acento; Sora nos títulos, Inter no texto.
+   LAYOUT: título curto, visualizador grande, vistas e botão de RA logo abaixo, dados do stand numa linha. */
+:root{color-scheme:dark;--bg:#121217;--bg2:#1B1B22;--ink:#F3F1EE;--soft:#B9B6B2;--line:#2C2C35;--acc:#E8501E}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3.5vw,48px) max(5vw,16px);max-width:1320px;margin:0 auto}
+h1{font:600 clamp(28px,4vw,46px)/1.05 Sora,Arial,sans-serif;margin:0 0 8px;text-wrap:balance}
+.sub{color:var(--soft);margin:0;max-width:70ch}
+.viewer{position:relative;margin-top:20px;border-radius:18px;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#26262E 0%,#141419 75%);border:1px solid var(--line)}
+model-viewer{width:100%;height:min(70vh,720px);min-height:360px;display:block;--poster-color:transparent;background:transparent}
+.ra{position:absolute;right:16px;bottom:16px;background:var(--acc);color:#1A0E08;border:0;border-radius:999px;padding:12px 20px;font:600 16px Inter,Arial,sans-serif;min-height:44px;cursor:pointer}
+.dica{position:absolute;left:16px;bottom:16px;color:var(--soft);font-size:14px;background:rgba(18,18,23,.75);padding:8px 12px;border-radius:10px;pointer-events:none}
+.load{position:absolute;inset:auto 0 0 0;height:4px;background:transparent}.load i{display:block;height:100%;width:0;background:var(--acc);transition:width .2s}
+.vistas{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.vistas button{background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:10px 18px;font:500 16px Inter,Arial,sans-serif;min-height:44px;cursor:pointer}
+.vistas button[aria-pressed=true]{border-color:var(--acc);color:#fff;background:#2A1A14}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.dados{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:28px}
+.dados div{background:var(--bg);padding:16px 18px}.dados b{display:block;font:600 24px/1.1 Sora,Arial,sans-serif;white-space:nowrap}.dados span{color:var(--soft);font-size:14px}
+.como{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-top:32px}
+.como h2{font:600 20px/1.2 Sora,Arial,sans-serif;margin:0 0 8px}.como p{margin:0 0 8px;color:var(--soft)}
+.como a{color:var(--ink);text-underline-offset:3px}
+.nota{color:var(--soft);font-size:14px;margin-top:28px;border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:600px){model-viewer{height:58vh}.dica{display:none}.ra{left:16px;right:16px}}
+@media(prefers-reduced-motion:reduce){.load i{transition:none}}
+.volta{margin:0 0 16px;font-size:15px}.volta a{color:var(--soft);text-decoration:none}.volta a:hover{color:var(--ink)}
+</style>
+</head>
+<body>
+<main class="band">
+  <p class="volta"><a href="../">← Voltar para a apresentação</a></p>
+  <h1>Stand NGV Ecossistema em 3D</h1>
+  <p class="sub">Abradilan Conexão Farma 2027. Gire o stand, escolha uma vista ou abra em realidade aumentada para ver o stand no tamanho real, no seu espaço.</p>
+
+  <div class="viewer">
+    <model-viewer id="mv" src="NGV-Abradilan-2027-stand.glb" ios-src="NGV-Abradilan-2027-stand.usdz" poster="poster.jpg"
+      alt="Modelo 3D do stand NGV Ecossistema, 8 x 5 m, com anel suspenso em degradê, parede de fundo preta, depósito com painel de LED, bancada e lounge"
+      camera-controls touch-action="pan-y" camera-orbit="40deg 72deg auto" field-of-view="26deg" min-camera-orbit="auto 0deg auto" max-camera-orbit="auto 90deg auto"
+      shadow-intensity="1" shadow-softness="0.8" exposure="1.2" environment-image="neutral" interaction-prompt="none"
+      ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto" ar-placement="floor">
+      <button slot="ar-button" class="ra">Ver em realidade aumentada</button>
+      <div class="load" slot="progress-bar"><i id="barra"></i></div>
+    </model-viewer>
+    <span class="dica" id="dica">Arraste para girar · pinça ou roda para aproximar</span>
+  </div>
+
+  <div class="vistas" role="group" aria-label="Vistas prontas">
+    <button data-o="40deg 72deg auto" aria-pressed="true">Perspectiva</button>
+    <button data-o="90deg 85deg auto">Frente</button>
+    <button data-o="0deg 85deg auto">Lateral esquerda</button>
+    <button data-o="180deg 85deg auto">Lateral direita</button>
+    <button data-o="128deg 50deg auto">Aérea</button>
+    <button data-o="90deg 0deg auto">Planta</button>
+  </div>
+
+  <div class="dados">
+    <div><b>8,00 x 5,00 m</b><span>40 m², ilha de ponta</span></div>
+    <div><b>3 lados</b><span>abertos para o corredor</span></div>
+    <div><b>2,98 m</b><span>altura máxima (topo do anel)</span></div>
+    <div><b>7,92 x 4,74 m</b><span>anel suspenso em degradê</span></div>
+    <div><b>2,00 x 1,00 m</b><span>painel de LED com vídeo institucional</span></div>
+  </div>
+
+  <div class="como">
+    <div>
+      <h2>No iPhone ou iPad</h2>
+      <p>Toque em “Ver em realidade aumentada”, aponte para o chão e toque para posicionar. O stand aparece em tamanho real; com dois dedos você reduz para ver como maquete.</p>
+      <p>Se o botão não abrir aqui, use o arquivo <a href="NGV-Abradilan-2027-stand.usdz" rel="ar">NGV-Abradilan-2027-stand.usdz</a>: ele abre direto no visualizador de RA do iOS.</p>
+    </div>
+    <div>
+      <h2>No Android</h2>
+      <p>Toque em “Ver em realidade aumentada” e siga o visualizador do Google. Se não abrir aqui, use o arquivo <a href="NGV-Abradilan-2027-stand.glb">NGV-Abradilan-2027-stand.glb</a> em um visualizador 3D.</p>
+    </div>
+    <div>
+      <h2>No computador</h2>
+      <p>Arraste para girar, use a roda para aproximar e clique com o botão direito para deslocar. As vistas prontas levam aos ângulos principais.</p>
+    </div>
+  </div>
+
+  <p class="nota">Modelo simplificado para celular, a partir do projeto 3D do stand (revisão R02). Sem pessoas e sem os cabos de suspensão do anel, que sobem até a estrutura do pavilhão. Cores de tela podem variar das cores impressas.</p>
+</main>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.3.1/dist/model-viewer.min.js"></script>
+<script>
+{
+  const mv = document.getElementById('mv');
+  const bs = [...document.querySelectorAll('.vistas button')];
+  bs.forEach(b => b.addEventListener('click', () => {
+    mv.cameraOrbit = b.dataset.o; mv.fieldOfView = "26deg";
+    bs.forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+  }));
+  const barra = document.getElementById('barra');
+  mv.addEventListener('progress', e => { const p = e.detail.totalProgress; barra.style.width = (p * 100) + '%'; if (p >= 1) setTimeout(() => barra.style.width = '0', 400); });
+  mv.addEventListener('camera-change', e => { if (e.detail.source === 'user-interaction') bs.forEach(x => x.setAttribute('aria-pressed', 'false')); });
+}
+</script>
+</body>
+</html>
