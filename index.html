@@ -1,287 +1,274 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stand NGV Ecossistema · Abradilan Conexão Farma 2027</title>
-<meta name="description" content="Apresentação do stand NGV Ecossistema para a Abradilan Conexão Farma 2027, com renders e o stand em 3D e realidade aumentada.">
-<meta property="og:title" content="Stand NGV Ecossistema · Abradilan Conexão Farma 2027">
-<meta property="og:image" content="https://projetos.75lab.com.br/ngv-abradilan-2027-stand/renders/01-perspectiva-frente-esquerda.jpg">
+<title>NGV × 75 LAB · Stand Abradilan Conexão Farma 2027</title>
+<meta name="description" content="Stand NGV Ecossistema na Abradilan Conexão Farma 2027 (8 × 5 m, ilha de ponta): anel suspenso com o degradê da marca, parede preta com Brazmix, NGD4 e NGV Educação, painel de LED, lounge, bancada e o stand em 3D e realidade aumentada.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="NGV × 75 LAB · Stand Abradilan Conexão Farma 2027">
+<meta property="og:image" content="https://projetos.75lab.com.br/ngv-abradilan-2027-stand/assets/render/og.jpg">
+<meta name="versao" id="versaoDeck" content="20261207142340">
+<script>
+(function(){var v=document.getElementById('versaoDeck').content;
+fetch('versao.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(n){n=(n||'').trim();
+if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSearchParams(location.search);q.set('v',n);location.replace(location.pathname+'?'+q.toString()+location.hash);}}).catch(function(){});})();
+</script>
+<link rel="icon" href="assets/logos/ngv-simbolo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400..700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
-<style>
-html,body{margin:0;background:#0B0B0E}
-html{scroll-snap-type:y mandatory;scroll-behavior:smooth}
-.quadro{position:relative;margin:0 auto;overflow:hidden;scroll-snap-align:center;width:calc(1920px*var(--s,.5));height:calc(1080px*var(--s,.5))}
-.quadro + .quadro{margin-top:var(--gap,0px)}
-.quadro > section{position:absolute;left:0;top:0;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;transform:scale(var(--s,.5));transform-origin:0 0}
-.quadro > section *{box-sizing:border-box}
-.barra{position:fixed;right:16px;bottom:16px;display:flex;gap:8px;z-index:5}
-.barra a{font:600 15px Inter,Arial,sans-serif;text-decoration:none;border-radius:999px;padding:11px 18px;min-height:44px;display:inline-flex;align-items:center;box-shadow:0 6px 20px rgba(0,0,0,.35)}
-.barra .p{background:#E8501E;color:#1A0E08}
-.barra .s{background:#1B1B22;color:#F3F1EE;border:1px solid #2E2E38}
-a:focus-visible{outline:3px solid #E8501E;outline-offset:2px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
-/* deck */
-:root{--bg:#121217;--bg2:#1B1B22;--ink:#F3F1EE;--soft:#B9B6B2;--acc:#E8501E;--accink:#1A0E08;--line:#2E2E38}
-section{padding:128px;background:var(--bg);color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:28px;line-height:1.4}
-section h1{font-family:'Sora',Arial,sans-serif;font-weight:600;font-size:96px;line-height:1.05;margin:0;color:var(--ink)}
-section h2{font-family:'Sora',Arial,sans-serif;font-weight:600;font-size:64px;line-height:1.08;margin:0;color:var(--ink)}
-section h3{font-family:'Sora',Arial,sans-serif;font-weight:600;font-size:40px;line-height:1.15;margin:0;color:var(--ink)}
-section p{margin:0;font-size:28px;color:var(--soft)}
-.eyebrow{font-size:24px;font-weight:600;color:var(--acc);margin:0 0 20px}
-.small{font-size:24px;color:var(--soft)}
-
-/* foto de ponta a ponta com legenda sobre um degradê escuro */
-.bleed{padding:0}
-.bleed .foto{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover}
-.bleed .sombra{position:absolute;left:0;top:660px;width:1920px;height:420px;background:linear-gradient(180deg,rgba(18,18,23,0) 0%,rgba(18,18,23,.94) 78%)}
-.bleed .legenda{position:absolute;left:128px;top:864px;width:1500px}
-.bleed .legenda h3{margin-bottom:10px}
-.bleed .legenda p{color:#D9D6D2}
-
-/* capa */
-.capa .sombra{top:520px;height:560px}
-.capa .titulo{position:absolute;left:128px;top:704px;width:1500px}
-.capa .titulo p{font-size:32px;color:#E4E1DD;margin-top:16px}
-.capa .titulo .small{margin-top:24px}
-
-/* números com foto à direita */
-.numeros .foto-dir{position:absolute;left:1000px;top:0;width:920px;height:1080px;object-fit:cover}
-.numeros .texto{width:780px}
-.numeros h2{margin-bottom:56px}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:48px 40px}
-.stat .num{font-family:'Sora',Arial,sans-serif;font-weight:600;font-size:64px;line-height:1.05;color:var(--ink);white-space:nowrap}
-.stat .lab{font-size:24px;color:var(--soft);margin-top:8px}
-
-/* duas fotos lado a lado */
-.dupla h2{margin-bottom:48px}
-.fotos2{display:flex;gap:32px}
-.fotos2 .item{width:816px}
-.fotos2 img{width:816px;height:459px;object-fit:cover;border-radius:12px}
-.fotos2 p{margin-top:20px;font-size:24px}
-
-/* planta com marcadores numerados */
-.planta{padding:128px 128px 128px 96px}
-.planta .mapa{position:absolute;left:96px;top:120px;width:1205px;height:760px}
-.planta .mapa img{width:1205px;height:760px;border-radius:12px}
-.planta .pin{position:absolute;width:52px;height:52px;border-radius:26px;background:var(--acc);color:var(--accink);font-family:'Sora',Arial,sans-serif;font-weight:700;font-size:26px;line-height:52px;text-align:center}
-.planta .frente{position:absolute;left:96px;top:900px;width:1205px;text-align:center;font-size:24px;color:var(--soft)}
-.planta .lado{position:absolute;left:1360px;top:120px;width:440px}
-.planta .lado h2{font-size:56px;margin-bottom:36px}
-.legenda-num{display:flex;flex-direction:column;gap:14px}
-.legenda-num .li{display:flex;gap:16px;align-items:baseline}
-.legenda-num .n{font-family:'Sora',Arial,sans-serif;font-weight:700;font-size:24px;color:var(--acc);width:28px;flex:none}
-.legenda-num .t{font-size:24px;color:var(--ink)}
-
-/* foto grande à direita com texto à esquerda */
-.lado-foto .foto-dir{position:absolute;left:760px;top:0;width:1160px;height:1080px;object-fit:cover}
-.lado-foto .texto{width:540px}
-.lado-foto h2{font-size:56px;margin-bottom:32px}
-.lado-foto p{margin-bottom:24px}
-
-/* cartões dos elementos */
-.elementos{background:var(--bg2)}
-.elementos h2{margin-bottom:56px}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:32px}
-.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:36px 40px}
-.card h3{margin-bottom:12px}
-.card .dado{font-family:'Sora',Arial,sans-serif;font-weight:600;font-size:28px;color:var(--acc);margin-bottom:10px}
-.card p{font-size:24px}
-
-/* RA: lâmina de destaque em laranja */
-.ra{background:var(--acc);color:var(--accink)}
-.ra h2{color:var(--accink);font-size:72px;width:1300px;margin-bottom:56px}
-.ra .passos{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
-.ra .passo .n{font-family:'Sora',Arial,sans-serif;font-weight:700;font-size:72px;line-height:1;color:var(--accink)}
-.ra .passo p{color:var(--accink);font-size:28px;margin-top:16px}
-.ra .link{margin-top:72px;font-size:28px;color:var(--accink)}
-.ra .link a{color:var(--accink);font-weight:600}
-.ra aside{margin-top:28px;font-size:22px;color:var(--accink);opacity:.8;width:1300px}
-
-/* encerramento */
-.fecho{background:var(--bg2);display:flex;flex-direction:column;justify-content:center}
-.fecho h1{margin-bottom:24px}
-.fecho p{font-size:32px}
-.fecho .small{margin-top:48px}
-
-/* chegada suave das legendas e títulos */
-@keyframes sobe{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-.bleed .legenda,.capa .titulo{animation:sobe .7s ease-out .15s both}
-.stats .stat{animation:sobe .6s ease-out both}
-.stats .stat:nth-child(2){animation-delay:.1s}.stats .stat:nth-child(3){animation-delay:.2s}.stats .stat:nth-child(4){animation-delay:.3s}
-
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/deck.css?v=20261207142340">
 </head>
 <body>
-<main>
-<div class="quadro"><section id="cover" class="bleed capa" data-transition="fade">
-<img class="foto" src="renders/02-perspectiva-frente-direita.jpg" alt="Perspectiva do stand NGV Ecossistema pelo corredor da frente, lado direito, com o anel suspenso em degradê, o balcão NGV e a bancada">
-<div class="sombra"></div>
-<div class="titulo">
-<h1>Stand NGV Ecossistema</h1>
-<p>Abradilan Conexão Farma 2027 · ilha de ponta de 8 x 5 m</p>
-<p class="small">Apresentação do projeto · dezembro de 2026</p>
-</div>
-<aside>Abertura. O stand é uma ilha de 40 m² com três lados abertos. O anel em degradê é o elemento que identifica a NGV de longe.</aside>
-</section></div>
-<div class="quadro"><section id="numeros" class="numeros">
-<img class="foto-dir" src="renders/04-aerea.jpg" alt="Vista aérea do stand: anel elíptico suspenso sobre o lounge, parede de fundo preta, depósito com painel de LED e balcão na esquina">
-<div class="texto">
-<p class="eyebrow">O stand em números</p>
-<h2>Uma ilha aberta para três corredores</h2>
-<div class="stats">
-<div class="stat"><p class="num">8 x 5 m</p><p class="lab">40 m² em ilha de ponta</p></div>
-<div class="stat"><p class="num">3 lados</p><p class="lab">abertos: frente e as duas laterais</p></div>
-<div class="stat"><p class="num">2,98 m</p><p class="lab">altura máxima, no topo do anel</p></div>
-<div class="stat"><p class="num">2 x 1 m</p><p class="lab">painel de LED com vídeo institucional</p></div>
-</div>
-</div>
-</section></div>
-<div class="quadro"><section id="frente-esq" class="bleed" data-transition="fade">
-<img class="foto" src="renders/01-perspectiva-frente-esquerda.jpg" alt="Perspectiva do stand pelo corredor da frente, lado esquerdo: parede preta com o logo Brazmix, displays das marcas, depósito laranja com painel de LED e lounge com puffs">
-<div class="sombra"></div>
-<div class="legenda">
-<h3>Perspectiva pela frente, lado esquerdo</h3>
-<p>Parede de fundo preta com o Brazmix e os displays das marcas; o depósito laranja leva o painel de LED na face da frente.</p>
-</div>
-</section></div>
-<div class="quadro"><section id="frontal" class="bleed" data-transition="fade">
-<img class="foto" src="renders/03-frontal.jpg" alt="Vista frontal do stand com o anel em degradê e o logo NGV Ecossistema ao centro, displays à esquerda, painel de LED, bancada à direita e balcão NGV na esquina">
-<div class="sombra"></div>
-<div class="legenda">
-<h3>Vista frontal</h3>
-<p>O anel em degradê identifica o stand de longe, com o logo NGV Ecossistema voltado para o corredor principal.</p>
-</div>
-</section></div>
-<div class="quadro"><section id="laterais" class="dupla">
-<h2>Pelos corredores laterais</h2>
-<div class="fotos2">
-<div class="item">
-<img src="renders/05-lateral-esquerda.jpg" alt="Vista pelo corredor esquerdo: displays das marcas junto à parede, porta do depósito laranja e lounge com mesas e puffs">
-<p>Corredor esquerdo: displays, porta do depósito e lounge.</p>
-</div>
-<div class="item">
-<img src="renders/06-lateral-direita.jpg" alt="Vista pelo corredor direito: balcão NGV na esquina, puffs em arco, bancada em L com banquetas e os logos NGD4 e NGV Educação na parede">
-<p>Corredor direito: balcão de recepção, puffs em arco e bancada.</p>
-</div>
-</div>
-</section></div>
-<div class="quadro"><section id="planta" class="planta">
-<div class="mapa">
-<img src="renders/07-planta-recorte.jpg" alt="Planta do stand vista de cima: displays e depósito ao fundo, bancada em L à direita, mesas e puffs no centro, puffs em arco, roleta e balcão na frente">
-<div class="pin" style="left:155px;top:43px">1</div>
-<div class="pin" style="left:492px;top:121px">2</div>
-<div class="pin" style="left:492px;top:255px">3</div>
-<div class="pin" style="left:881px;top:26px">4</div>
-<div class="pin" style="left:129px;top:328px">5</div>
-<div class="pin" style="left:967px;top:363px">6</div>
-<div class="pin" style="left:876px;top:674px">7</div>
-<div class="pin" style="left:1036px;top:674px">8</div>
-</div>
-<p class="frente">Frente do stand: corredor principal</p>
-<div class="lado">
-<p class="eyebrow">Layout</p>
-<h2>Planta do stand</h2>
-<div class="legenda-num">
-<div class="li"><p class="n">1</p><p class="t">Displays das marcas e logo Brazmix</p></div>
-<div class="li"><p class="n">2</p><p class="t">Depósito com estante e geladeira</p></div>
-<div class="li"><p class="n">3</p><p class="t">Painel de LED 2 x 1 m</p></div>
-<div class="li"><p class="n">4</p><p class="t">Bancada em L com café e banquetas</p></div>
-<div class="li"><p class="n">5</p><p class="t">Mesas bistrô com puffs</p></div>
-<div class="li"><p class="n">6</p><p class="t">Lounges com puff em arco</p></div>
-<div class="li"><p class="n">7</p><p class="t">Roleta de prêmios</p></div>
-<div class="li"><p class="n">8</p><p class="t">Balcão de recepção NGV</p></div>
-</div>
-</div>
-</section></div>
-<div class="quadro"><section id="parede" class="lado-foto">
-<img class="foto-dir" src="renders/09-parede-brazmix.jpg" alt="Parede de fundo preta com o logo Brazmix em relevo sobre os displays Savedent, Bellafio, De Llares e Códice, ao lado do depósito laranja">
-<div class="texto">
-<p class="eyebrow">Parede de fundo</p>
-<h2>Preta atrás do Brazmix</h2>
-<p>A parede segue preta na área dos displays, como a cliente aprovou. A onda laranja da marca passa pelo depósito e leva o olhar até o painel de LED.</p>
-<p>Logo Brazmix em relevo acima dos displays Savedent, Bellafio, De Llares e Códice.</p>
-</div>
-</section></div>
-<div class="quadro"><section id="painel" class="lado-foto">
-<img class="foto-dir" src="renders/11-deposito-e-painel.jpg" alt="Depósito laranja com o painel de LED de 2 x 1 m na face da frente, moldura em neon laranja, ao lado dos displays e acima das mesas do lounge">
-<div class="texto">
-<p class="eyebrow">Painel de LED</p>
-<h2>Vídeo institucional na frente do depósito</h2>
-<p>Painel de 2,00 x 1,00 m com moldura em neon laranja, visível do corredor da frente e do lounge.</p>
-<p>O conteúdo é o vídeo institucional da NGV. A imagem no painel é só ilustrativa.</p>
-</div>
-</section></div>
-<div class="quadro"><section id="lounge" class="bleed" data-transition="fade">
-<img class="foto" src="renders/08-lounge-e-painel.jpg" alt="Lounge do stand com mesas bistrô pretas e puffs laranja, com os displays, o painel de LED e a bancada ao fundo, sob o anel">
-<div class="sombra"></div>
-<div class="legenda">
-<h3>Lounge</h3>
-<p>Mesas bistrô e puffs laranja, com puffs em arco nos cantos para conversas mais longas.</p>
-</div>
-</section></div>
-<div class="quadro"><section id="bancada" class="bleed" data-transition="fade">
-<img class="foto" src="renders/10-bancada.jpg" alt="Bancada em L com tampo laranja, ponto de café e três banquetas brancas, com os logos NGD4 e NGV Educação em relevo na parede">
-<div class="sombra"></div>
-<div class="legenda">
-<h3>Bancada e café</h3>
-<p>Bancada em L com tampo laranja e LED laranja por baixo; acima, os logos NGD4 e NGV Educação em relevo.</p>
-</div>
-</section></div>
-<div class="quadro"><section id="elementos" class="elementos">
-<p class="eyebrow">Elementos de marca</p>
-<h2>O que leva a NGV para o corredor</h2>
-<div class="cards">
-<div class="card"><h3>Anel suspenso</h3><p class="dado">7,92 x 4,74 m · topo a 2,98 m</p><p>Faixa de 40 cm com o degradê da marca e LED azul por baixo, com três logos NGV Ecossistema.</p></div>
-<div class="card"><h3>Logos em relevo</h3><p class="dado">7 logos</p><p>Três no anel, um no balcão e, na parede, NGV Educação, NGD4 e Brazmix.</p></div>
-<div class="card"><h3>Painel de LED</h3><p class="dado">2,00 x 1,00 m</p><p>Vídeo institucional da NGV na frente do depósito, com moldura em neon laranja.</p></div>
-<div class="card"><h3>Luz</h3><p class="dado">LED laranja e azul</p><p>Projetores na parede, LED laranja sob a bancada e no balcão, LED azul no anel.</p></div>
-</div>
-</section></div>
-<div class="quadro"><section id="ra" class="ra">
-<p class="eyebrow" style="color:#1A0E08">Realidade aumentada</p>
-<h2>Veja o stand em 3D e no tamanho real, no seu espaço</h2>
-<div class="passos">
-<div class="passo"><p class="n">1</p><p>Abra a página 3D do stand no celular ou no computador.</p></div>
-<div class="passo"><p class="n">2</p><p>No celular, toque em “Ver em realidade aumentada”.</p></div>
-<div class="passo"><p class="n">3</p><p>Aponte para o chão e toque: o stand aparece em 8 x 5 m. Com dois dedos ele vira maquete.</p></div>
-</div>
-<p class="link">Página 3D e RA: <a href="3d/">projetos.75lab.com.br/ngv-abradilan-2027-stand/3d</a></p>
-<aside>Funciona no iPhone e no iPad (AR Quick Look) e no Android (visualizador do Google). No computador, dá para girar o stand e escolher vistas prontas.</aside>
-</section></div>
-<div class="quadro"><section id="fecho" class="fecho">
-<h1>Stand NGV Ecossistema</h1>
-<p>Abradilan Conexão Farma 2027</p>
-<p class="small">Projeto 75 LAB · revisão R02 · dezembro de 2026</p>
-</section></div>
-</main>
-<nav class="barra" aria-label="Atalhos">
-<a class="s" href="NGV-Abradilan-2027-renders.zip" download>Baixar renders</a>
-<a class="p" href="3d/">Ver em 3D e RA</a>
-</nav>
-<script>
-(() => {
-  const r = document.documentElement, qs = [...document.querySelectorAll('.quadro')];
-  function ajusta() {
-    const s = Math.min(innerWidth / 1920, innerHeight / 1080);
-    r.style.setProperty('--s', s);
-    r.style.setProperty('--gap', innerWidth < innerHeight ? '12px' : Math.max(0, innerHeight - 1080 * s) + 'px');
-  }
-  ajusta(); addEventListener('resize', ajusta);
-  function atual() {
-    const m = innerHeight / 2; let i = 0, d = 1e9;
-    qs.forEach((q, k) => { const b = q.getBoundingClientRect(), c = Math.abs(b.top + b.height / 2 - m); if (c < d) { d = c; i = k; } });
-    return i;
-  }
-  addEventListener('keydown', e => {
-    const prox = ['ArrowDown', 'ArrowRight', 'PageDown', ' '].includes(e.key), ant = ['ArrowUp', 'ArrowLeft', 'PageUp'].includes(e.key);
-    if (!prox && !ant) return;
-    e.preventDefault();
-    const i = Math.max(0, Math.min(qs.length - 1, atual() + (prox ? 1 : -1)));
-    qs[i].scrollIntoView({block: 'center'});
-  });
-})();
-</script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-carrinho" viewBox="0 0 24 24"><path d="M3 4h3l2.4 11.2a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L21 8H7M10 20.5a1 1 0 1 0 0-.01M18 20.5a1 1 0 1 0 0-.01"/></symbol><symbol id="i-loja" viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9h18M9 20v-6h6v6"/></symbol><symbol id="i-relogio" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 7v5l3.5 2"/></symbol><symbol id="i-moeda" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M14.8 9.2c-.5-.9-1.6-1.4-2.8-1.4c-1.7 0-3 .9-3 2.2c0 3 6 1.6 6 4.4c0 1.3-1.3 2.2-3 2.2c-1.3 0-2.5-.6-3-1.6M12 6v1.8M12 16.6v1.6"/></symbol><symbol id="i-pessoas" viewBox="0 0 24 24"><path d="M9 11a3.5 3.5 0 1 0 0-7a3.5 3.5 0 1 0 0 7M2.5 20c.7-3.4 3.3-5.5 6.5-5.5s5.8 2.1 6.5 5.5M16 4.3a3.5 3.5 0 0 1 0 6.6M18 14.8c1.9.8 3.2 2.6 3.6 5.2"/></symbol><symbol id="i-alvo" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 7a5 5 0 1 0 0 10a5 5 0 1 0 0-10M12 11a1 1 0 1 0 0 2a1 1 0 1 0 0-2M19 5l-7 7"/></symbol><symbol id="i-mapa" viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2l6 2l6-2V4l-6 2l-6-2M9 4v14M15 6v14"/></symbol><symbol id="i-calendario" viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5M8 14h2M12 14h2M16 14h0"/></symbol><symbol id="i-caminhao" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 9h4l3 3v4h-7M6 19a2 2 0 1 0 0-.01M17 19a2 2 0 1 0 0-.01"/></symbol><symbol id="i-grafico" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></symbol><symbol id="i-qr" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></symbol><symbol id="i-olho" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7s10 7 10 7s-3.6 7-10 7S2 12 2 12M12 9a3 3 0 1 0 0 6a3 3 0 1 0 0-6"/></symbol><symbol id="i-lampada" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 1 3.5 10.9V17h-7v-3.1A6 6 0 0 1 12 3M9.5 20.5h5"/></symbol><symbol id="i-prato" viewBox="0 0 24 24"><path d="M4 13c0 4 3.6 6.5 8 6.5s8-2.5 8-6.5H4M8 10c0-1.5 1-1.5 1-3M12 10c0-1.5 1-1.5 1-3M16 10c0-1.5 1-1.5 1-3"/></symbol><symbol id="i-megafone" viewBox="0 0 24 24"><path d="M3 10v4h3l7 5V5L6 10H3M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></symbol><symbol id="i-celular" viewBox="0 0 24 24"><path d="M7 2h10v20H7zM11 18.5h2"/></symbol><symbol id="i-caixa" viewBox="0 0 24 24"><path d="M3 7l9-4l9 4v10l-9 4l-9-4V7M3 7l9 4l9-4M12 11v10"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M8 12.5l2.8 2.8L16.5 9.5"/></symbol><symbol id="i-bandeira" viewBox="0 0 24 24"><path d="M5 21V4M5 4h12l-2.5 4L17 12H5"/></symbol><symbol id="i-trofeu" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0V4M8 6H4.5c0 3 1.5 4.5 3.7 4.5M16 6h3.5c0 3-1.5 4.5-3.7 4.5M12 13v4M8 20h8M9.5 17h5"/></symbol><symbol id="i-etiqueta" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10l-8 8L3 12M7.5 7.5h.01"/></symbol><symbol id="i-raio" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8l9-12h-7l1-8"/></symbol><symbol id="i-lata" viewBox="0 0 24 24"><path d="M6 5c0-1.1 2.7-2 6-2s6 .9 6 2v14c0 1.1-2.7 2-6 2s-6-.9-6-2V5M6 5c0 1.1 2.7 2 6 2s6-.9 6-2M6 10h12M6 15h12"/></symbol><symbol id="i-ciclo" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-14.3 4.9M4 12a8 8 0 0 1 14.3-4.9M18.5 3v4.2h-4.2M5.5 21v-4.2h4.2"/></symbol><symbol id="i-aperto" viewBox="0 0 24 24"><path d="M2 11l4-4l4 2l3-2l4 1l5 4M2 11l5 5c1 1 2.4 1 3.3 0M8 13l3 3M11 11l4 4c.8.8 2 .8 2.8 0l2.2-2.2"/></symbol>
+<symbol id="i-livro" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5M4 19a2 2 0 0 1 2-2h13M8 7h7M8 10h5"/></symbol>
+<symbol id="i-seta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15M13 6l6 6-6 6"/></symbol>
+<symbol id="i-mao" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 11V4.5a1.5 1.5 0 0 1 3 0V10m0-1.5a1.5 1.5 0 0 1 3 0V11m0-1a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7L3.3 14a1.6 1.6 0 0 1 2.6-1.8L9 15"/></symbol>
+<symbol id="i-panela" viewBox="0 0 24 24"><path d="M3 10h18M5 10v7a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-7M1.5 10H3M21 10h1.5M9 6.5c0-1 1-1 1-2.5M13 6.5c0-1 1-1 1-2.5"/></symbol>
+<symbol id="i-gota" viewBox="0 0 24 24"><path d="M12 3s6 6.4 6 10.6A6 6 0 0 1 6 13.6C6 9.4 12 3 12 3M9.5 14.5a2.6 2.6 0 0 0 2.5 2.5"/></symbol>
+<symbol id="i-balanca" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0L5 7M19 7l-3 6a3 3 0 0 0 6 0l-3-6"/></symbol>
+<symbol id="i-repete" viewBox="0 0 24 24"><path d="M4 9a8 8 0 0 1 14-3l2 2M20 4v4h-4M20 15a8 8 0 0 1-14 3l-2-2M4 20v-4h4"/></symbol>
+<symbol id="i-chef" viewBox="0 0 24 24"><path d="M7 14v6h10v-6M7 14a4 4 0 0 1-1.5-7.7A4.5 4.5 0 0 1 12 4a4.5 4.5 0 0 1 6.5 2.3A4 4 0 0 1 17 14H7M7 17h10"/></symbol>
+<symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9c-4.6-1-8-4.5-8-9V6l8-3M8.5 12l2.5 2.5L16 9.5"/></symbol>
+<symbol id="i-sol" viewBox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></symbol>
+<symbol id="i-regua" viewBox="0 0 24 24"><path d="M3 16L16 3l5 5L8 21l-5-5M7 12l2 2M10 9l2 2M13 6l2 2"/></symbol>
+<symbol id="i-dado" viewBox="0 0 24 24"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3s-3.6 3-8 3s-8-1.3-8-3M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21M12 7a2.5 2.5 0 1 0 0 5a2.5 2.5 0 1 0 0-5"/></symbol>
+<symbol id="i-bussola" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M15.5 8.5l-2 5l-5 2l2-5l5-2"/></symbol><symbol id="i-pincel" viewBox="0 0 24 24"><path d="M18.5 3.5l2 2l-8.5 8.5l-2-2l8.5-8.5M10 12c-2.2-.2-4 1.3-4.2 3.6c-.1 1.5-.9 2.6-2.3 3.2c3.6 1 7.6-.3 8.5-3.8"/></symbol><symbol id="i-fabrica" viewBox="0 0 24 24"><path d="M3 21V10l5 3v-3l5 3v-3l5 3V4h3v17H3M7 17h2M12 17h2M17 17h1"/></symbol><symbol id="i-chip" viewBox="0 0 24 24"><path d="M7 7h10v10H7zM10 10h4v4h-4zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></symbol><symbol id="i-faca" viewBox="0 0 24 24"><path d="M3 21l10.5-10.5M13.5 10.5l5.2-5.2a2.2 2.2 0 0 1 0 3.1l-6 6.6l-2.3-2.3"/></symbol><symbol id="i-fogo" viewBox="0 0 24 24"><path d="M12 3c.8 3 5 5.2 5 10a5 5 0 0 1-10 0c0-2.6 1.4-4.2 2.4-5.2c0 2 .9 3.2 2.1 3.2c0-3-1-5.3.5-8"/></symbol><symbol id="i-cubos" viewBox="0 0 24 24"><path d="M4 14.5l4-2l4 2v4.2l-4 2l-4-2v-4.2M12 14.5l4-2l4 2v4.2l-4 2l-4-2M8 5.5l4-2l4 2v4.2l-4 2l-4-2V5.5"/></symbol><symbol id="i-selo" viewBox="0 0 24 24"><path d="M12 2l2.4 2.2l3.2-.4l.9 3.1l2.9 1.5l-1.1 3l1.1 3l-2.9 1.5l-.9 3.1l-3.2-.4L12 22l-2.4-2.2l-3.2.4l-.9-3.1l-2.9-1.5l1.1-3l-1.1-3l2.9-1.5l.9-3.1l3.2.4L12 2M8.5 12l2.5 2.5l4.5-5"/></symbol><symbol id="i-casa" viewBox="0 0 24 24"><path d="M3 11l9-7l9 7M5 9.5V20h14V9.5M10 20v-5h4v5"/></symbol><symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 8h4l2-3h6l2 3h4v12H3V8M12 10.5a3.5 3.5 0 1 0 0 7a3.5 3.5 0 1 0 0-7"/></symbol><symbol id="i-prancheta" viewBox="0 0 24 24"><path d="M9 3h6v3H9zM7 4.5H5V21h14V4.5h-2M8.5 12l2 2l4-4M8.5 17.5h7"/></symbol><symbol id="i-painel" viewBox="0 0 24 24"><path d="M3 4h18v16H3zM3 9h18M8 9v11M11 13.5h6M11 16.5h4"/></symbol><symbol id="i-festa" viewBox="0 0 24 24"><path d="M2 5c6.5 3 13.5 3 20 0M5 6.3l1.6 5l2-4.5M10.5 7.3l1.5 5l1.5-5M16 6.8l1.8 4.6l1.6-5.2"/></symbol><symbol id="i-floco" viewBox="0 0 24 24"><path d="M12 2v20M3.5 7l17 10M3.5 17l17-10M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5"/></symbol><symbol id="i-presente" viewBox="0 0 24 24"><path d="M3 9h18v4H3zM5 13v8h14v-8M12 9v12M12 9C10 5 6.5 5 6.5 7.3C6.5 9 10 9 12 9c2 0 5.5 0 5.5-1.7C17.5 5 14 5 12 9"/></symbol><symbol id="i-coracao" viewBox="0 0 24 24"><path d="M12 20s-8-4.7-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.3 12 20 12 20"/></symbol><symbol id="i-lupa" viewBox="0 0 24 24"><path d="M10.5 3a7.5 7.5 0 1 0 0 15a7.5 7.5 0 1 0 0-15M21 21l-5.2-5.2"/></symbol><symbol id="i-mensagem" viewBox="0 0 24 24"><path d="M4 4h16v12H8.5L4 20V4M8 8.5h8M8 11.5h5"/></symbol><symbol id="i-pote" viewBox="0 0 24 24"><path d="M5 9h14l-1.2 11H6.2L5 9M4 5.5h16V9H4zM9 13h6"/></symbol><symbol id="i-cronometro" viewBox="0 0 24 24"><path d="M12 8a7 7 0 1 0 0 14a7 7 0 1 0 0-14M12 11.5v3.5l2.2 1.4M10 2.5h4M12 2.5v3M18.4 6.6l1.6-1.6"/></symbol><symbol id="i-garfo" viewBox="0 0 24 24"><path d="M7 3v18M4.5 3v5a2.5 2.5 0 0 0 5 0V3M17 21V3c-2.5 1.6-3.5 4.6-3.5 8.5h3.5"/></symbol><symbol id="i-sacola" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8M9 8V6.5a3 3 0 0 1 6 0V8"/></symbol><symbol id="i-confete" viewBox="0 0 24 24"><path d="M4 20l3.6-11l7.4 7.4L4 20M14 3.5v2.5M19.5 7l-2 1.5M20.5 13h-2.5M16.5 2.5l1 1.5"/></symbol><symbol id="i-sobe" viewBox="0 0 24 24"><path d="M3 17l6-6l4 4l8-8M15 7h6v6"/></symbol><symbol id="i-igreja" viewBox="0 0 24 24"><path d="M12 2v4M10 4h4M7 21v-9l5-4l5 4v9M4 21h16M10 21v-4h4v4"/></symbol><symbol id="i-tigela" viewBox="0 0 24 24"><path d="M3 11h18a9 9 0 0 1-18 0M8 7.5c0-1.3 1-1.3 1-2.6M12 7.5c0-1.3 1-1.3 1-2.6M16 7.5c0-1.3 1-1.3 1-2.6M9 20h6"/></symbol><symbol id="i-pessoa" viewBox="0 0 24 24"><path d="M12 11a4 4 0 1 0 0-8a4 4 0 1 0 0 8M4.5 21c.8-4 3.8-6.5 7.5-6.5s6.7 2.5 7.5 6.5"/></symbol><symbol id="i-ar" viewBox="0 0 24 24"><path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4M12 7l5 2.8v5.4L12 18l-5-2.8V9.8L12 7M7 9.8l5 2.8l5-2.8M12 12.6V18"/></symbol>
+<symbol id="i-tesoura" viewBox="0 0 24 24"><path d="M6 6a2.5 2.5 0 1 0 0 .01M6 18a2.5 2.5 0 1 0 0 .01M8 7.5L20 17M8 16.5L20 7"/></symbol>
+<symbol id="i-espatula" viewBox="0 0 24 24"><path d="M4 20l6.5-6.5M10.5 13.5l2 2M12 12l7-7a2 2 0 0 1 2.8 0l-9 9.8L10.5 13.5"/></symbol>
+<symbol id="i-bolsa" viewBox="0 0 24 24"><path d="M6 8h12v12H6zM9 8V6a3 3 0 0 1 6 0v2M6 13h12M11 13v2h2v-2"/></symbol>
+<symbol id="i-xicara" viewBox="0 0 24 24"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9M17 10.5h1.5a2.5 2.5 0 0 1 0 5H17M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3M3 21h16"/></symbol>
+<symbol id="i-tomada" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M9.5 9v3M14.5 9v3M12 15.5v1.5"/></symbol>
+<symbol id="i-camadas" viewBox="0 0 24 24"><path d="M12 3l9 5l-9 5l-9-5l9-5M3 12.5l9 5l9-5M3 17l9 5l9-5"/></symbol>
+<symbol id="i-bobina" viewBox="0 0 24 24"><path d="M7 4a3 8 0 1 0 0 16a3 8 0 1 0 0-16M7 4h10a3 8 0 0 1 0 16H7M7 10a1 2 0 1 0 0 4a1 2 0 1 0 0-4"/></symbol>
+<symbol id="i-fita" viewBox="0 0 24 24"><path d="M3 15h18M3 15l1.5-3h15l1.5 3M6 18.5l-1 2M12 18.5v2M18 18.5l1 2M7 12V9M12 12V8M17 12V9"/></symbol>
+<symbol id="i-altura" viewBox="0 0 24 24"><path d="M12 3v18M8 7l4-4l4 4M8 17l4 4l4-4M3 3h4M3 21h4"/></symbol>
+<symbol id="i-coluna" viewBox="0 0 24 24"><path d="M4 4h16v4H4zM8 8v12M16 8v12M5 20h14"/></symbol>
+</svg>
+<div id="wrap"><div id="stage">
+  <!-- 01 · capa: o stand em 3D sobre o grafite, com o degradê da marca num arco atrás -->
+  <section class="tela escuro v capa" data-titulo="Capa" data-capitulo="Abertura">
+    <div class="marcas"><div class="par"><img class="bd" src="assets/logos/ngv-branco.png" alt="Logo NGV"><span class="x">×</span><img class="lab" src="assets/logos/logo-branco.svg" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(Stand)</b> Abradilan Conexão Farma 2027</span></div>
+    <div class="arco" aria-hidden="true"></div>
+    <div class="capa-txt">
+      <span class="eyebrow" data-a="sobe"><b>(R02)</b> Ilha de ponta · 8 × 5 m · 40 m²</span>
+      <h1 data-a="cortina" style="--d:1">Inovação para uma<br><em>nova geração do varejo.</em></h1>
+      <p class="lead" data-a="sobe" style="--d:3">O ecossistema NGV num stand aberto para três corredores: o anel com a marca no alto, a parede preta com Brazmix, NGD4 e NGV Educação, o painel de LED e o lounge para conversar.</p>
+      <button class="botao seta" data-ir="1" data-a="sobe" style="--d:4">Começar</button>
+    </div>
+    <img class="capa-r" data-a="dir" style="--d:2" src="assets/render/capa-stand.webp" data-amplia="assets/render/01-perspectiva-frente-esquerda.webp" alt="Stand NGV Ecossistema em 3D, vista diagonal pela frente esquerda">
+    <aside class="roteiro" hidden>Este é o stand da NGV Ecossistema para a Abradilan Conexão Farma 2027, uma ilha de ponta de 8 por 5 metros, aberta para três corredores. A ideia é colocar o ecossistema inteiro num só lugar: o anel suspenso com a marca no alto, que se vê de longe, a parede preta com Brazmix, NGD4 e NGV Educação, o painel de LED com o vídeo institucional e o lounge para o comercial conversar. Esta é a revisão R02, já com a parede preta que vocês aprovaram.</aside>
+  </section>
+  <!-- 02 · números: cinco números grandes que contam ao entrar, com a vista aérea sangrando à direita -->
+  <section class="tela claro v numeros" data-parte="1" data-titulo="O stand em números" data-capitulo="1 · O stand">
+    <div class="marcas"><div class="par"><img class="bd" src="assets/logos/ngv-preto.png" alt="Logo NGV"><span class="x">×</span><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(02)</b> O stand</span></div>
+    <figure class="v-sangra" data-a="cortina" style="--d:1"><img class="v-ken" src="assets/render/04-aerea.webp" data-amplia alt="Vista aérea do stand com o anel suspenso sobre o lounge"><figcaption><small>Vista aérea</small>O anel cobre o stand inteiro e marca o espaço de longe.</figcaption></figure>
+    <div class="v-corpo meia">
+      <div class="topo">
+        <span class="rot" data-a="sobe">O stand em números</span>
+        <h2 data-a="cortina" style="--d:1">Uma ilha aberta<br><em>para três corredores.</em></h2>
+      </div>
+      <div class="nm-g">
+        <div class="v-num" data-a="sobe" style="--d:2"><b><span data-conta="40">0</span> m²</b><span>8 × 5 m, ilha de ponta</span></div>
+        <div class="v-num" data-a="sobe" style="--d:3"><b><span data-conta="3">0</span> lados</b><span>abertos: a frente e as duas laterais</span></div>
+        <div class="v-num" data-a="sobe" style="--d:4"><b><span data-conta="2.98" data-casas="2">0</span> m</b><span>altura máxima, no topo do anel</span></div>
+        <div class="v-num" data-a="sobe" style="--d:5"><b><span data-conta="7">0</span> logos</b><span>em relevo: três no anel, quatro no stand</span></div>
+      </div>
+      <p class="pq" data-a="sobe" style="--d:6"><b>Por quê</b><span>Na ponta da rua, o stand é visto de três lados. Nada fecha a frente nem as laterais: quem passa enxerga o lounge e entra.</span></p>
+    </div>
+    <aside class="roteiro" hidden>Em números: são 40 metros quadrados, 8 por 5, numa ilha de ponta. Três lados ficam abertos, a frente e as duas laterais, então o stand é visto de qualquer corredor. A altura máxima é 2,98 metros, no topo do anel, dentro do limite de 3 metros da feira. E são sete logos em relevo: três no anel e quatro no stand.</aside>
+  </section>
+  <!-- 03 · vista de frente em cinema, com três números no pé -->
+  <section class="tela papel v frente" data-parte="1" data-titulo="Vista de frente" data-capitulo="1 · O stand">
+    <div class="marcas"><div class="par"><img class="bd" src="assets/logos/ngv-preto.png" alt="Logo NGV"><span class="x">×</span><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(03)</b> O stand</span></div>
+    <figure class="fr-img" data-a="zoom" style="--d:1"><img class="v-ken" src="assets/render/frente.webp" data-amplia="assets/render/03-frontal.webp" alt="Stand visto de frente: anel com o logo NGV Ecossistema, painel de LED, parede preta com Brazmix, NGD4 e NGV Educação"></figure>
+    <div class="fr-pe">
+      <div><span class="rot" data-a="sobe" style="--d:2">Vista de frente</span>
+        <h2 data-a="cortina" style="--d:3">De longe, a marca<br><em>flutuando no alto.</em></h2></div>
+      <p class="pq" data-a="sobe" style="--d:7"><b>Por quê</b><span>Com o corredor cheio, o que se vê primeiro é o que está acima das cabeças. Por isso a marca sobe no anel e a frente fica livre para entrar.</span></p>
+      <ul class="fr-n" data-a="sobe" style="--d:5"><li><b>1</b>anel</li><li><b>3</b>marcas na parede</li><li><b>1</b>painel de LED</li></ul>
+    </div>
+    <aside class="roteiro" hidden>De frente, quem chega pelo corredor vê primeiro o anel com o logo NGV Ecossistema, no alto. Embaixo, o painel de LED com o vídeo institucional e, ao fundo, a parede preta com Brazmix, NGD4 e NGV Educação. A frente fica aberta: o balcão de recepção está na esquina e o lounge convida a entrar.</aside>
+  </section>
+  <!-- 04 · mais vistas: trocam sozinhas com zoom lento; a lista ao lado escolhe (no PDF vira grade) -->
+  <section class="tela papel v vistas" data-parte="1" data-titulo="Uma volta pelo stand" data-capitulo="1 · O stand">
+    <div class="marcas"><div class="par"><img class="bd" src="assets/logos/ngv-preto.png" alt="Logo NGV"><span class="x">×</span><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(04)</b> O stand</span></div>
+    <div class="gl-palco" data-a="zoom" style="--d:1">
+      <figure><img src="assets/render/01-perspectiva-frente-esquerda.webp" data-amplia alt="Perspectiva pela frente esquerda"><figcaption>Frente esquerda</figcaption></figure>
+      <figure><img src="assets/render/02-perspectiva-frente-direita.webp" data-amplia alt="Perspectiva pela frente direita"><figcaption>Frente direita</figcaption></figure>
+      <figure><img src="assets/render/05-lateral-esquerda.webp" data-amplia alt="Lateral esquerda do stand"><figcaption>Lateral esquerda</figcaption></figure>
+      <figure><img src="assets/render/06-lateral-direita.webp" data-amplia alt="Lateral direita do stand"><figcaption>Lateral direita</figcaption></figure>
+      <figure><img src="assets/render/04-aerea.webp" data-amplia alt="Vista aérea do stand"><figcaption>Vista aérea</figcaption></figure>
+    </div>
+    <div class="gl-l">
+      <span class="rot" data-a="sobe">Mais vistas</span>
+      <h2 data-a="cortina" style="--d:1">Uma volta <em>pelo stand.</em></h2>
+      <ol class="gl-mini" data-a="sobe" style="--d:3">
+        <li><img src="assets/render/01-perspectiva-frente-esquerda.webp" alt=""><div><b>Frente esquerda</b><span>o balcão NGV recebe na esquina</span></div></li>
+        <li><img src="assets/render/02-perspectiva-frente-direita.webp" alt=""><div><b>Frente direita</b><span>a bancada laranja e o café</span></div></li>
+        <li><img src="assets/render/05-lateral-esquerda.webp" alt=""><div><b>Lateral esquerda</b><span>o lounge aberto para o corredor</span></div></li>
+        <li><img src="assets/render/06-lateral-direita.webp" alt=""><div><b>Lateral direita</b><span>bancada e logos na parede preta</span></div></li>
+        <li><img src="assets/render/04-aerea.webp" alt=""><div><b>Vista aérea</b><span>o anel marca o stand de longe</span></div></li>
+      </ol>
+      <p class="pq" data-a="sobe" style="--d:5"><b>Por quê</b><span>Cada lado foi pensado para quem chega por ali. Nenhuma frente é fundo.</span></p>
+    </div>
+    <aside class="roteiro" hidden>Uma volta pelo stand. Pela frente esquerda, o balcão da NGV recebe na esquina. Pela direita, a bancada laranja com o café. Pelas laterais, o lounge e a bancada ficam abertos para o corredor. E de cima, o anel cobre o stand inteiro e marca o espaço de longe.</aside>
+  </section>
+  <!-- 05 · o anel: recorte do anel com o logo na placa de acrílico, e os dados em linha -->
+  <section class="tela escuro v anel-t" data-parte="1" data-titulo="O anel suspenso" data-capitulo="1 · O stand">
+    <div class="marcas"><div class="par"><img class="bd" src="assets/logos/ngv-branco.png" alt="Logo NGV"><span class="x">×</span><img class="lab" src="assets/logos/logo-branco.svg" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(05)</b> O stand</span></div>
+    <figure class="an-img" data-a="cortina" style="--d:1"><img class="v-ken" src="assets/render/anel.webp" data-amplia="assets/render/03-frontal.webp" alt="Detalhe do anel suspenso com o degradê da marca e o logo NGV Ecossistema em relevo sobre a placa de acrílico"></figure>
+    <div class="an-t">
+      <span class="rot" data-a="sobe" style="--d:2">O anel suspenso</span>
+      <h2 data-a="cortina" style="--d:3">A marca no alto,<br><em>visível de qualquer corredor.</em></h2>
+    </div>
+    <div class="v-tres quatro an-d" data-a="sobe" style="--d:5">
+      <div><b class="n">7,92 × 4,74 m</b><p>anel elíptico, pendurado na estrutura do pavilhão</p></div>
+      <div><b class="n">40 cm</b><p>faixa com o degradê da marca e LED azul por baixo</p></div>
+      <div><b class="n">2,98 m</b><p>topo do anel, dentro do limite de 3 m da feira</p></div>
+      <div><b class="n">3 logos</b><p>NGV Ecossistema em relevo, sobre placa de acrílico</p></div>
+    </div>
+    <aside class="roteiro" hidden>O anel é o elemento que marca o stand de longe. Ele é elíptico, com 7,92 por 4,74 metros, e fica pendurado na estrutura do pavilhão. A faixa tem 40 centímetros com o degradê da marca e LED azul por baixo. O topo fica em 2,98 metros, dentro do limite de 3 metros. São três logos NGV Ecossistema em relevo, cada um fixado numa placa de acrílico: um na frente e um em cada ponta.</aside>
+  </section>
+  <!-- 06 · planta: pinos que pulsam; passar o mouse no pino ou na lista acende o par -->
+  <section class="tela claro v pla cap" data-parte="2" data-titulo="A planta" data-capitulo="2 · Por dentro">
+    <div class="marcas"><div class="par"><img class="bd" src="assets/logos/ngv-preto.png" alt="Logo NGV"><span class="x">×</span><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(06)</b> Por dentro</span></div>
+    <div class="pla-m" data-a="zoom" style="--d:1"><img src="assets/render/planta.webp" data-amplia alt="Planta do stand vista de cima"><button class="pin" data-n="1" style="left:15.0%;top:9.1%;--i:0"><b>1</b><span>Displays das marcas e Brazmix</span></button><button class="pin" data-n="2" style="left:43.0%;top:19.3%;--i:1"><b>2</b><span>Depósito</span></button><button class="pin" data-n="3" style="left:43.0%;top:37.0%;--i:2"><b>3</b><span>Painel de LED 2 × 1 m</span></button><button class="pin" data-n="4" style="left:75.3%;top:6.8%;--i:3"><b>4</b><span>Bancada em L com café</span></button><button class="pin" data-n="5" style="left:12.9%;top:46.6%;--i:4"><b>5</b><span>Mesas bistrô com puffs</span></button><button class="pin" data-n="6" style="left:82.4%;top:51.2%;--i:5"><b>6</b><span>Lounge com puff em arco</span></button><button class="pin" data-n="7" style="left:74.9%;top:92.1%;--i:6"><b>7</b><span>Roleta de prêmios</span></button><button class="pin" data-n="8" style="left:88.1%;top:92.1%;--i:7"><b>8</b><span>Balcão de recepção NGV</span></button>
+      <span class="pla-ori f">Frente · corredor principal</span><span class="pla-ori t">Fundo · parede preta</span></div>
+    <div class="pla-d">
+      <span class="rot" data-a="sobe">Planta · 8 × 5 m</span>
+      <h2 data-a="cortina" style="--d:1">Conversa no centro,<br><em>marcas no fundo.</em></h2>
+      <ol class="pla-l" data-a="sobe" style="--d:3"><li data-n="1"><b>1</b>Displays das marcas e Brazmix</li><li data-n="2"><b>2</b>Depósito com estante e geladeira</li><li data-n="3"><b>3</b>Painel de LED 2 × 1 m</li><li data-n="4"><b>4</b>Bancada em L com café e banquetas</li><li data-n="5"><b>5</b>Mesas bistrô com puffs</li><li data-n="6"><b>6</b>Lounge com puff em arco</li><li data-n="7"><b>7</b>Roleta de prêmios</li><li data-n="8"><b>8</b>Balcão de recepção NGV</li></ol>
+      <p class="pq" data-a="sobe" style="--d:6"><b>Por quê</b><span>A recepção e a roleta ficam na esquina, onde o fluxo passa. As marcas ficam no fundo, na parede preta, e o lounge no meio, para sentar e conversar.</span></p>
+    </div>
+    <aside class="roteiro" hidden>Esta é a planta vista de cima, com a frente para o corredor principal embaixo. Na esquina, o balcão de recepção da NGV e a roleta de prêmios, onde passa o fluxo. No fundo, a parede preta com os displays das marcas e o Brazmix, o depósito com estante e geladeira e, na frente dele, o painel de LED. À direita, a bancada em L com café e banquetas. No meio, as mesas bistrô com puffs e o lounge com puff em arco.</aside>
+  </section>
+  <!-- 07 · ambiente: render grande à esquerda, texto e itens à direita -->
+  <section class="tela escuro v amb" data-parte="2" data-titulo="A parede preta" data-capitulo="2 · Por dentro">
+    <div class="marcas"><div class="par"><img class="bd" src="assets/logos/ngv-branco.png" alt="Logo NGV"><span class="x">×</span><img class="lab" src="assets/logos/logo-branco.svg" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(07)</b> Por dentro</span></div>
+    <figure class="amb-f" data-a="cortina" style="--d:1"><img class="v-ken" src="assets/render/09-parede-brazmix.webp" data-amplia alt="Parede preta do fundo com o logo Brazmix em relevo sobre os displays Savedent, Bellafio, De Llares e Códice"></figure>
+    <div class="amb-t">
+      <span class="rot" data-a="sobe" style="--d:2">A parede do fundo</span>
+      <h2 data-a="cortina" style="--d:3">A parede preta,<br><em>como vocês aprovaram.</em></h2>
+      <p class="sub" data-a="sobe" style="--d:4">O fundo do stand fica na versão preta, no lugar da azul. No escuro, o Brazmix e os displays das marcas saltam da parede.</p>
+      <ul class="amb-l" data-a="sobe" style="--d:5"><li><b>Brazmix</b>em relevo, sobre os displays</li><li><b>4 displays</b>Savedent, Bellafio, De Llares e Códice</li><li><b>Projetores</b>no alto, iluminando a parede</li></ul>
+      <p class="pq" data-a="sobe" style="--d:6"><b>Por quê</b><span>Com o fundo escuro, quem leva a cor são as marcas.</span></p>
+    </div>
+    <aside class="roteiro" hidden>Esta é a parede do fundo na opção preta, a que vocês aprovaram. Com o fundo escuro, quem aparece são as marcas: o Brazmix em relevo e, embaixo, os displays Savedent, Bellafio, De Llares e Códice, iluminados pelos projetores no alto.</aside>
+  </section>
+  <!-- 08 · ambiente: render grande à esquerda, texto e itens à direita -->
+  <section class="tela papel v amb" data-parte="2" data-titulo="Painel de LED e depósito" data-capitulo="2 · Por dentro">
+    <div class="marcas"><div class="par"><img class="bd" src="assets/logos/ngv-preto.png" alt="Logo NGV"><span class="x">×</span><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(08)</b> Por dentro</span></div>
+    <figure class="amb-f" data-a="cortina" style="--d:1"><img class="v-ken" src="assets/render/11-deposito-e-painel.webp" data-amplia alt="Depósito laranja com o painel de LED de 2 por 1 metro na frente, com moldura em neon laranja"></figure>
+    <div class="amb-t">
+      <span class="rot" data-a="sobe" style="--d:2">Painel de LED e depósito</span>
+      <h2 data-a="cortina" style="--d:3">O vídeo da NGV<br><em>no meio do stand.</em></h2>
+      <p class="sub" data-a="sobe" style="--d:4">O painel de LED de 2 × 1 m fica na frente do depósito, com o vídeo institucional da NGV e uma moldura em neon laranja.</p>
+      <ul class="amb-l" data-a="sobe" style="--d:5"><li><b>2,00 × 1,00 m</b>painel de LED com vídeo institucional</li><li><b>Neon laranja</b>na moldura do painel</li><li><b>Depósito</b>com estante e geladeira</li></ul>
+      <p class="pq" data-a="sobe" style="--d:6"><b>Por quê</b><span>O painel é visto da frente e das duas laterais, e esconde a porta do depósito.</span></p>
+    </div>
+    <aside class="roteiro" hidden>No centro do fundo fica o depósito, revestido em laranja. Na frente dele, o painel de LED de 2 por 1 metro passa o vídeo institucional da NGV, com uma moldura em neon laranja. O painel é visto da frente e das duas laterais e ainda esconde a porta do depósito, onde ficam a estante e a geladeira.</aside>
+  </section>
+  <!-- 09 · ambiente: render grande à esquerda, texto e itens à direita -->
+  <section class="tela claro v amb" data-parte="2" data-titulo="Lounge" data-capitulo="2 · Por dentro">
+    <div class="marcas"><div class="par"><img class="bd" src="assets/logos/ngv-preto.png" alt="Logo NGV"><span class="x">×</span><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(09)</b> Por dentro</span></div>
+    <figure class="amb-f" data-a="cortina" style="--d:1"><img class="v-ken" src="assets/render/08-lounge-e-painel.webp" data-amplia alt="Lounge com mesas bistrô pretas e puffs laranja, com os displays, o painel de LED e a bancada ao fundo, sob o anel"></figure>
+    <div class="amb-t">
+      <span class="rot" data-a="sobe" style="--d:2">Lounge</span>
+      <h2 data-a="cortina" style="--d:3">Lugar para sentar<br><em>e conversar.</em></h2>
+      <p class="sub" data-a="sobe" style="--d:4">Mesas bistrô pretas com puffs laranja no centro, e puffs em arco nos cantos para as conversas mais longas.</p>
+      <ul class="amb-l" data-a="sobe" style="--d:5"><li><b>Mesas bistrô</b>pretas, com puffs laranja</li><li><b>Puffs em arco</b>nos cantos, para conversas longas</li><li><b>Sob o anel</b>com o LED azul por cima</li></ul>
+      <p class="pq" data-a="sobe" style="--d:6"><b>Por quê</b><span>O lounge fica sob o anel: quem senta está dentro da marca.</span></p>
+    </div>
+    <aside class="roteiro" hidden>O centro do stand é o lounge. Mesas bistrô pretas com puffs laranja, para uma conversa rápida, e puffs em arco nos cantos, para as conversas mais longas. Tudo fica embaixo do anel, então quem senta está dentro da marca.</aside>
+  </section>
+  <!-- 10 · ambiente: render grande à esquerda, texto e itens à direita -->
+  <section class="tela escuro v amb" data-parte="2" data-titulo="Bancada e café" data-capitulo="2 · Por dentro">
+    <div class="marcas"><div class="par"><img class="bd" src="assets/logos/ngv-branco.png" alt="Logo NGV"><span class="x">×</span><img class="lab" src="assets/logos/logo-branco.svg" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(10)</b> Por dentro</span></div>
+    <figure class="amb-f" data-a="cortina" style="--d:1"><img class="v-ken" src="assets/render/10-bancada.webp" data-amplia alt="Bancada em L com tampo laranja, ponto de café e três banquetas brancas, com os logos NGD4 e NGV Educação em relevo na parede"></figure>
+    <div class="amb-t">
+      <span class="rot" data-a="sobe" style="--d:2">Bancada e café</span>
+      <h2 data-a="cortina" style="--d:3">Café na bancada,<br><em>marcas na parede.</em></h2>
+      <p class="sub" data-a="sobe" style="--d:4">Bancada em L com tampo laranja e LED laranja por baixo, ponto de café e banquetas. Acima, os logos NGD4 e NGV Educação em relevo na parede preta.</p>
+      <ul class="amb-l" data-a="sobe" style="--d:5"><li><b>Bancada em L</b>tampo laranja e LED laranja por baixo</li><li><b>Café</b>com banquetas brancas</li><li><b>NGD4 e NGV Educação</b>em relevo na parede preta</li></ul>
+      <p class="pq" data-a="sobe" style="--d:6"><b>Por quê</b><span>O café segura o visitante no stand, e enquanto ele toma, as marcas estão na frente dele.</span></p>
+    </div>
+    <aside class="roteiro" hidden>No lado direito fica a bancada em L, com tampo laranja e LED laranja por baixo, o ponto de café e as banquetas. Na parede preta, acima da bancada, os logos NGD4 e NGV Educação em relevo. O café segura o visitante no stand e, enquanto ele toma, as marcas estão bem na frente dele.</aside>
+  </section>
+  <!-- 11 · luz e marca: quatro itens com ícone, sobre o grafite -->
+  <section class="tela escuro v luz" data-parte="2" data-titulo="Luz e marca" data-capitulo="2 · Por dentro">
+    <div class="marcas"><div class="par"><img class="bd" src="assets/logos/ngv-branco.png" alt="Logo NGV"><span class="x">×</span><img class="lab" src="assets/logos/logo-branco.svg" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(11)</b> Por dentro</span></div>
+    <div class="v-corpo">
+      <div class="topo lado">
+        <div><span class="rot" data-a="sobe">Luz e marca</span>
+        <h2 data-a="cortina" style="--d:1">A luz desenha <em>as cores da NGV.</em></h2></div>
+        <p class="sub" data-a="sobe" style="--d:2">Azul no anel, laranja na bancada e no balcão, branco nas marcas. As mesmas cores do degradê da marca.</p>
+      </div>
+      <div class="lz-faixa" data-a="risca" style="--d:3"></div>
+      <div class="v-tres quatro" data-a="sobe" style="--d:4">
+        <div><svg class="ico"><use href="#i-ciclo"/></svg><h3>LED azul no anel</h3><p>Por baixo da faixa de 40 cm: o anel brilha sobre o lounge.</p></div>
+        <div><svg class="ico"><use href="#i-raio"/></svg><h3>LED laranja</h3><p>Sob o tampo da bancada e no balcão de recepção.</p></div>
+        <div><svg class="ico"><use href="#i-lampada"/></svg><h3>Projetores</h3><p>No alto da parede preta, sobre o Brazmix e os displays.</p></div>
+        <div><svg class="ico"><use href="#i-painel"/></svg><h3>Painel de LED</h3><p>2 × 1 m com o vídeo institucional e moldura em neon laranja.</p></div>
+      </div>
+    </div>
+    <figure class="lz-img" data-a="sobe" style="--d:6"><img class="v-ken" src="assets/render/02-perspectiva-frente-direita.webp" data-amplia alt="Stand pela frente direita: LED azul sob o anel, LED laranja na bancada e no balcão"></figure>
+    <aside class="roteiro" hidden>A luz do stand repete as cores da marca. O anel tem LED azul por baixo da faixa e brilha sobre o lounge. A bancada e o balcão de recepção têm LED laranja. Os projetores, no alto, iluminam a parede preta com o Brazmix e os displays. E o painel de LED, com a moldura em neon laranja, fica no meio de tudo.</aside>
+  </section>
+  <!-- 12 · o stand em 3D: visualizador girável na tela e QR para abrir em realidade aumentada no celular -->
+  <section class="tela claro v s-ar cap" data-parte="3" data-titulo="O stand em 3D e em RA" data-capitulo="3 · Em 3D">
+    <div class="marcas"><div class="par"><img class="bd" src="assets/logos/ngv-preto.png" alt="Logo NGV"><span class="x">×</span><img class="lab" src="assets/logos/logo-preto.png" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(12)</b> Em 3D</span></div>
+    <div class="ar-t">
+      <span class="rot" data-a="sobe">Realidade aumentada</span>
+      <h2 data-a="cortina" style="--d:1">Gire o stand aqui.<br><em>Veja no seu espaço.</em></h2>
+      <p class="sub" data-a="sobe" style="--d:2">Arraste o modelo ao lado para girar o stand e aproxime com a roda do mouse. Para ver em tamanho real, aponte a câmera do celular para o QR code.</p>
+      <ol class="ar-passos" data-a="sobe" style="--d:3">
+        <li><b>1</b><span>Aponte a câmera do celular para o QR code.</span></li>
+        <li><b>2</b><span>Toque em <em>Ver no meu espaço</em> e aponte para o chão.</span></li>
+        <li><b>3</b><span>O stand aparece em 8 × 5 m. Com dois dedos ele vira maquete.</span></li>
+      </ol>
+      <a class="botao seta ar-cel" href="https://projetos.75lab.com.br/ar/ngv-stand-conexao-farma/" target="_blank" rel="noopener">Ver no meu espaço</a>
+    </div>
+    <div class="visor" data-a="zoom" style="--d:2">
+      <model-viewer class="mv" id="mvAr" data-src="https://projetos.75lab.com.br/ar/ngv-stand-conexao-farma/display.glb?v=5" data-ios="https://projetos.75lab.com.br/ar/ngv-stand-conexao-farma/display.usdz?v=5" poster="assets/ar/poster.webp" alt="Stand NGV Ecossistema em 3D" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="10deg" interaction-prompt="none" camera-orbit="-25deg 68deg auto" min-camera-orbit="auto 20deg auto" max-camera-orbit="auto 88deg auto" shadow-intensity="0.8" shadow-softness="1" environment-image="neutral" exposure="1" tone-mapping="none" ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto"></model-viewer>
+      <a class="qr-ar" href="https://projetos.75lab.com.br/ar/ngv-stand-conexao-farma/" target="_blank" rel="noopener"><img src="assets/qr/ngv-stand.png" alt="QR code para abrir o stand em realidade aumentada"><b>Aponte o celular<br>e veja em tamanho real</b></a>
+      <span class="cta"><svg class="ico"><use href="#i-mao"/></svg>Arraste para girar</span>
+    </div>
+    <aside class="roteiro" hidden>Agora o stand em 3D. Aqui na tela dá para girar e aproximar, para ver de qualquer ângulo. E para ver no tamanho real, é só apontar a câmera do celular para o QR code: abre a página do stand, toca em ver no meu espaço, aponta para o chão e o stand aparece em 8 por 5 metros. Com dois dedos ele diminui e vira uma maquete em cima da mesa.</aside>
+  </section>
+  <!-- 13 · encerramento: obrigado, frase de impacto e o logo grande da 75 LAB -->
+  <section class="tela escuro v obrigado" data-parte="3" data-titulo="Obrigado" data-capitulo="3 · Em 3D">
+    <div class="marcas"><div class="par"><img class="bd" src="assets/logos/ngv-branco.png" alt="Logo NGV"><span class="x">×</span><img class="lab" src="assets/logos/logo-branco.svg" alt="Logo 75 LAB"></div><span class="eyebrow"><b>(13)</b> Obrigado</span></div>
+    <div class="arco" aria-hidden="true"></div>
+    <div class="fim-c">
+      <div class="fim-t">
+        <h2 data-a="cortina" style="--d:1">Obrigado.</h2>
+        <p class="fim-f" data-a="sobe" style="--d:3">O ecossistema NGV inteiro,<br><em>num stand aberto para o corredor.</em></p>
+        <div class="fim-ct" data-a="sobe" style="--d:5">
+          <a class="botao seta" href="https://wa.me/5511986765634?text=Ol%C3%A1!%20Vi%20o%20stand%20da%20NGV%20para%20a%20Conex%C3%A3o%20Farma%202027%20e%20quero%20conversar." target="_blank" rel="noopener">Fale conosco no WhatsApp</a>
+          <span>Caique Becker, cofundador e Head de Trade · caique.becker@75lab.com.br<br>Daniel Coimbra, cofundador e CEO · daniel.coimbra@75lab.com.br<br>contato@75lab.com.br · 75lab.com.br · @setecincolab</span>
+        </div>
+      </div>
+      <img class="fim-logo" data-a="zoom" style="--d:2" src="assets/logos/logo-branco.svg" alt="75 LAB">
+    </div>
+    <p class="fonte">75 LAB Estratégia, Design e Produção Ltda · CNPJ 55.470.982/0001-77 · CENU, Centro Empresarial das Nações Unidas, Torre Norte · Av. das Nações Unidas, 12.901, Brooklin, São Paulo, SP, CEP 04578-910</p>
+    <aside class="roteiro" hidden>Obrigado. Em resumo: o ecossistema NGV inteiro num stand aberto para o corredor, com a marca no alto, as marcas na parede preta e lugar para sentar e conversar. A gente segue com o executivo e a montadora.</aside>
+  </section>
+
+  <ol id="fio" aria-label="Fio da história"><li data-p="1">O stand</li><li data-p="2">Por dentro</li><li data-p="3">Em 3D</li></ol>
+  <div id="topoBt"><button data-sumario>Sumário</button><a href="NGV-stand-Conexao-Farma-2027.pdf" download>PDF</a></div>
+  <div id="rodape"><div id="prog"><i></i></div><span id="cont">01 / 01</span><div class="nav"><button id="ant" aria-label="Tela anterior"><svg><use href="#i-seta"/></svg></button><button id="prox" aria-label="Próxima tela"><svg><use href="#i-seta"/></svg></button></div></div>
+  <aside id="sumario" aria-label="Sumário"><button class="fechar">Fechar</button><h3>Sumário</h3><ul id="sumLista"></ul></aside>
+  <div id="fala" aria-live="polite"></div>
+  <div id="wipe" aria-hidden="true"><div class="wp-a"></div><div class="wp-b"><div class="par-w"><img src="assets/logos/ngv-preto.png" alt=""><span>×</span><img class="l" src="assets/logos/logo-preto.png" alt=""></div></div></div>
+  <div id="faixas" aria-hidden="true"></div>
+  <div class="grao"></div>
+</div></div>
+<div id="caixa" role="dialog" aria-label="Imagem ampliada"><button class="fechar">Fechar</button><img id="cxImg" alt=""></div>
+<div id="cursor"></div><div id="anel"></div>
+<script src="assets/deck.js?v=20261207142340"></script>
 </body>
 </html>

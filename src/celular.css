@@ -1,0 +1,44 @@
+
+/* ===== celular: telas empilhadas, sem escala e sem rolagem lateral ===== */
+html.cel,html.cel body{height:auto;overflow-x:hidden;overflow-y:auto;background:var(--ink)}
+.cel #wrap{position:static;overflow:visible;background:none}
+.cel #stage{position:static;width:auto;height:auto;margin:0;transform:none!important;overflow:visible}
+.cel .tela{position:relative;inset:auto;opacity:1;visibility:visible;transform:none;filter:none;transition:none;padding:22px 20px 34px;min-height:0;overflow:hidden;display:flex;flex-direction:column;gap:16px}
+.cel .tela::before,.cel .grao,.cel #topoBt,.cel #rodape,.cel #cursor,.cel #anel,.cel #fala,.cel #fio,.cel #wipe,.cel #faixas,.cel #sumario,.cel .arco,.cel .pla-ori,.cel .s-ar .cta{display:none!important}
+.cel #caixa:not(.aberta){display:none!important}
+.cel .tela.v [data-a]{opacity:1!important;transform:none!important;clip-path:none!important}
+.cel .v-ken{transform:none!important}
+.cel .tela *{min-width:0}
+.cel .tela>*,.cel .v-corpo,.cel .marcas,.cel .fonte{position:relative!important;inset:auto!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;width:auto!important;max-width:100%!important;height:auto;margin:0}
+.cel .marcas{flex-wrap:wrap;gap:8px}
+.cel .marcas .eyebrow{margin-right:0;display:inline!important}
+.cel h1{font-size:44px!important}
+.cel h2{font-size:34px!important}
+.cel h3{font-size:21px!important}
+.cel p,.cel li,.cel .lead{font-size:15.5px!important}
+.cel img{max-width:100%;height:auto}
+.cel .capa-r{order:3}
+.cel .v-sangra,.cel .fr-img,.cel .an-img,.cel .amb-f,.cel .gl-palco{height:auto!important;aspect-ratio:16/9;flex:none}
+.cel .v-sangra img,.cel .an-img img,.cel .amb-f img{height:100%!important}
+.cel .an-img::after{display:none}
+.cel .v-tres,.cel .v-tres.quatro{grid-template-columns:1fr 1fr;gap:18px}
+.cel .v-tres>div{border-left:0;padding:0}
+.cel .nm-g{grid-template-columns:1fr 1fr;gap:18px}
+.cel .nm-g .v-num b{font-size:48px}
+.cel .fr-pe,.cel .topo.lado{flex-direction:column;align-items:flex-start;gap:14px}
+.cel .fr-n{flex-wrap:wrap;gap:16px}
+.cel .fr-n b{font-size:44px}
+.cel .gl-palco{position:relative!important}
+.cel .gl-palco figure{position:absolute!important;inset:0!important}
+.cel .gl-l,.cel .pla-d,.cel .amb-t,.cel .an-t,.cel .an-d,.cel .ar-t{position:static!important;width:auto!important}
+.cel .pla-m{position:relative!important;height:auto!important;aspect-ratio:1395/880;width:100%!important}
+.cel .pla-m>img{position:absolute!important;inset:0!important;height:100%}
+.cel .pin{position:absolute!important;width:24px;height:24px;font-size:12px}
+.cel .pin span{display:none}
+.cel .s-ar .visor{position:relative!important;height:62vh!important;min-height:380px;flex:none}
+.cel .s-ar .qr-ar{display:none}
+.cel .fim-c{flex-direction:column;align-items:flex-start}
+.cel .fim-t h2{font-size:80px!important}
+.cel .fim-logo{width:200px;margin:0}
+.cel .fim-ct .botao{font-size:14px!important}
+.cel .pq{position:static!important;width:auto!important;max-width:none!important;margin:18px 0 0!important}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=1600"><meta name="robots" content="noindex">
+<title>Abrir em HTML</title>
+<!-- Primeira página do PDF (fonte/gerar-pdf.mjs): leva quem recebeu o PDF para a versão em HTML. -->
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Barlow:wght@400;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1600px;height:900px;overflow:hidden;background:#141418;color:#F3F1EE;font-family:'Barlow',Arial,sans-serif;position:relative}
+.fundo{position:absolute;inset:0;background:url(assets/render/01-perspectiva-frente-esquerda.webp) center/cover no-repeat;opacity:.22}
+.fundo::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#141418 35%,rgba(20,20,24,.4))}
+.topo{position:absolute;left:110px;right:110px;top:66px;display:flex;justify-content:space-between;align-items:center;font-family:'Barlow Semi Condensed','Arial Narrow',sans-serif;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;z-index:1}
+.topo .m{display:flex;gap:16px;align-items:center}.topo img.b{height:44px}.topo img.l{height:20px}
+h1{position:absolute;left:110px;top:240px;width:900px;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:800;font-size:112px;line-height:.98;letter-spacing:-.012em;color:#fff;z-index:1}
+h1 em{font-style:normal;color:#FF7A1A}
+p{position:absolute;left:110px;top:500px;width:820px;font-size:23px;line-height:1.42;z-index:1}
+.bt{position:absolute;left:110px;top:650px;display:flex;align-items:center;gap:16px;background:#FF7A1A;color:#141418;font-family:'Barlow Semi Condensed','Arial Narrow',sans-serif;font-weight:700;font-size:19px;letter-spacing:.06em;text-transform:uppercase;padding:24px 32px;text-decoration:none;z-index:1}
+.u{position:absolute;left:110px;top:740px;font-family:'Barlow Semi Condensed','Arial Narrow',sans-serif;font-size:16px;z-index:1}
+.q{position:absolute;right:110px;top:250px;width:360px;text-align:center;z-index:1}
+.q img{width:360px;height:360px;display:block;background:#F3F1EE;padding:14px;box-shadow:14px 14px 0 #E8501E}
+.q span{display:block;margin-top:34px;font-family:'Barlow Semi Condensed','Arial Narrow',sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.descola{position:absolute;left:0;bottom:0;width:150px;height:150px;z-index:1;display:none}
+</style></head><body>
+<div class="fundo"></div>
+<div class="topo"><div class="m"><img class="b" src="assets/logos/ngv-branco.png" alt="Logo NGV"><span>×</span><img class="l" src="assets/logos/logo-branco.svg" alt="Logo 75 LAB"></div><span>Stand Abradilan Conexão Farma 2027</span></div>
+<h1>Esta apresentação foi feita <em>em HTML.</em></h1>
+<p>Este PDF mostra cada tela parada, uma por página. No link, a apresentação tem a planta interativa, as vistas do stand, o stand em 3D para girar, o QR para ver em realidade aumentada e o roteiro de fala.</p>
+<a class="bt" href="https://projetos.75lab.com.br/ngv-abradilan-2027-stand/">Clique aqui para acessar a apresentação completa →</a>
+<span class="u">projetos.75lab.com.br/ngv-abradilan-2027-stand</span>
+<div class="q"><img src="assets/img/qr-deck.png" alt="QR para a apresentação"><span>Ou aponte a câmera do celular</span></div>
+<div class="descola"></div>
+</body></html>
