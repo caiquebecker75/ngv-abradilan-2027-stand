@@ -42,3 +42,5 @@ html.cel,html.cel body{height:auto;overflow-x:hidden;overflow-y:auto;background:
 .cel .fim-logo{width:200px;margin:0}
 .cel .fim-ct .botao{font-size:14px!important}
 .cel .pq{position:static!important;width:auto!important;max-width:none!important;margin:18px 0 0!important}
+.cel .op-g{display:flex;flex-direction:column;gap:26px}
+.cel .op-fr{aspect-ratio:16/9;flex:none}
