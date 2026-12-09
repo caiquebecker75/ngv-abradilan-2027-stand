@@ -49,3 +49,7 @@ html.cel,html.cel body{height:auto;overflow-x:hidden;overflow-y:auto;background:
 .cel .alt-cab{position:relative;left:auto;top:auto;padding:24px 20px 12px}
 
 .cel .amb-f:has(img[src*="deposito-tomadas"]){aspect-ratio:1010/1080}
+.cel .cmp-f{position:relative;left:auto;bottom:auto;width:auto;height:auto;aspect-ratio:16/9}
+.cel .cmp-cab{position:relative;left:auto;top:auto;padding:24px 20px 12px}
+.cel .cota-cmp{position:relative;right:auto;bottom:auto;width:auto;margin:8px 20px 20px;font-size:14px}
+.cel .cota-cmp .cc-l{grid-template-columns:1.3fr 1fr 1fr}
