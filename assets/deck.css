@@ -491,7 +491,7 @@ html.pdf .s-ar .visor .cta{display:none}
 /* (09/12) cota 4 m: cabeçalho em cima, render à esquerda e a comparação cota 3 m x cota 4 m à direita (o anel sobe e ocupa o alto da imagem) */
 .cmp-cab{position:absolute;left:96px;top:104px;z-index:2}
 .cmp-cab h2{font-size:40px;line-height:1.05;margin-top:8px}
-.cmp-f{position:absolute;left:0;bottom:0;width:1280px;height:720px;margin:0;overflow:hidden}
+.cmp-f{position:absolute;left:0;bottom:40px;width:1160px;height:652px;margin:0;overflow:hidden}
 .cmp-f img{width:100%;height:100%;object-fit:contain}
 .cota-cmp{position:absolute;right:56px;bottom:150px;z-index:2;background:rgba(14,14,19,.82);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px 20px;font-size:16px;width:370px}
 .cota-cmp .cc-l{display:grid;grid-template-columns:1fr 104px 104px;gap:6px;padding:9px 0;border-top:1px solid rgba(255,255,255,.08);align-items:baseline}
