@@ -44,3 +44,8 @@ html.cel,html.cel body{height:auto;overflow-x:hidden;overflow-y:auto;background:
 .cel .pq{position:static!important;width:auto!important;max-width:none!important;margin:18px 0 0!important}
 .cel .op-g{display:flex;flex-direction:column;gap:26px}
 .cel .op-fr{aspect-ratio:16/9;flex:none}
+
+.cel .alt-f{position:relative;inset:auto;aspect-ratio:16/9}
+.cel .alt-cab{position:relative;left:auto;top:auto;padding:24px 20px 12px}
+
+.cel .amb-f:has(img[src*="deposito-tomadas"]){aspect-ratio:1010/1080}
