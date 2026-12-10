@@ -39,5 +39,21 @@
       if(pdf)mv.removeAttribute('auto-rotate');
       if(!mv.getAttribute('src')){mv.setAttribute('src',mv.dataset.src);mv.setAttribute('ios-src',mv.dataset.ios);}
     });
+    /* (10/12) texto dos logos preto (A) ou branco (B): troca o modelo, o pôster, o QR e o link da RA */
+    var ops=sec.querySelectorAll('.ar-op button'); if(!ops.length)return;
+    var A={src:mv.dataset.src,ios:mv.dataset.ios,poster:'assets/ar/poster.webp',qr:'assets/qr/ngv-stand.png',link:'https://projetos.75lab.com.br/ar/ngv-stand-conexao-farma/'};
+    var B={src:mv.dataset.srcB,ios:mv.dataset.iosB,poster:'assets/ar/poster-b.webp',qr:'assets/qr/ngv-stand-branco.png',link:A.link+'?modelo=branco'};
+    ops.forEach(function(b){
+      ['touchstart','touchend','pointerdown','keydown','click'].forEach(function(ev){b.addEventListener(ev,function(e){e.stopPropagation();});});
+      b.addEventListener('click',function(){
+        var o=b.dataset.op==='branco'?B:A;
+        ops.forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false');});
+        mv.dataset.src=o.src;mv.dataset.ios=o.ios;mv.setAttribute('poster',o.poster);
+        if(mv.getAttribute('src')){mv.setAttribute('ios-src',o.ios);mv.setAttribute('src',o.src);}
+        var pi=sec.querySelector('.mv-poster');if(pi)pi.src=o.poster;
+        var q=sec.querySelector('.qr-ar');if(q){q.href=o.link;q.querySelector('img').src=o.qr;}
+        var c=sec.querySelector('.ar-cel');if(c)c.href=o.link;
+      });
+    });
   });
 })();

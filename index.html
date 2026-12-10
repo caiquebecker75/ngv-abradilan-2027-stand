@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <meta property="og:title" content="NGV × 75 LAB · Stand Abradilan Conexão Farma 2027">
 <meta property="og:image" content="https://projetos.75lab.com.br/ngv-abradilan-2027-stand/assets/render/og.jpg">
-<meta name="versao" id="versaoDeck" content="20261209190146">
+<meta name="versao" id="versaoDeck" content="20261210062424">
 <script>
 (function(){var v=document.getElementById('versaoDeck').content;
 fetch('versao.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(n){n=(n||'').trim();
@@ -18,7 +18,7 @@ if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSea
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/deck.css?v=20261209190146">
+<link rel="stylesheet" href="assets/deck.css?v=20261210062424">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -140,6 +140,7 @@ if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSea
       <span class="rot" data-a="sobe" style="--d:1">O logo no anel · duas opções</span>
       <h2 data-a="cortina" style="--d:2">Texto preto ou branco:<br><em>o logo no mesmo tamanho nas duas.</em></h2>
     </div>
+    <a class="botao seta op-3d" href="#15" data-a="sobe" style="--d:3">Comparar as duas em 3D</a>
     <div class="op-g">
       <div class="op-c" data-a="sobe" style="--d:3">
         <figure class="op-f"><img src="assets/render/opcao-preto-logo.webp" data-amplia="assets/render/detalhe-logo-frente.webp" alt="Opção A: logo NGV Ecossistema no anel com símbolo colorido e texto preto, luz branca por trás"></figure>
@@ -152,7 +153,7 @@ if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSea
         <p class="op-l"><b>B · Texto branco</b><span>Versão negativa da marca. Atrás do texto a luz é mais suave, para o branco não sumir no brilho.</span></p>
       </div>
     </div>
-    <aside class="roteiro" hidden>Para o texto do logo no anel, trouxemos duas opções. Na opção A, o texto NGV Ecossistema é preto, como na versão oficial da marca, e fica recortado no brilho da luz por trás. Na opção B, o texto é branco. Nela a luz atrás do texto fica mais suave, porque com a luz cheia o branco some no brilho. O símbolo é colorido nas duas e o logo tem o mesmo tamanho, 1,16 metro na cota de 3 metros. Vocês escolhem a que preferem.</aside>
+    <aside class="roteiro" hidden>Para o texto do logo no anel, trouxemos duas opções. Na opção A, o texto NGV Ecossistema é preto, como na versão oficial da marca, e fica recortado no brilho da luz por trás. Na opção B, o texto é branco. Nela a luz atrás do texto fica mais suave, porque com a luz cheia o branco some no brilho. O símbolo é colorido nas duas e o logo tem o mesmo tamanho, 1,16 metro. Vocês escolhem a que preferem, e na tela do 3D dá para trocar entre as duas girando o stand.</aside>
   </section>
   <!-- 07 · planta: pinos que pulsam; passar o mouse no pino ou na lista acende o par -->
   <section class="tela claro v pla cap" data-parte="2" data-titulo="A planta" data-capitulo="2 · Por dentro">
@@ -268,7 +269,7 @@ if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSea
     <div class="ar-t">
       <span class="rot" data-a="sobe">Realidade aumentada</span>
       <h2 data-a="cortina" style="--d:1">Gire o stand aqui.<br><em>Veja no seu espaço.</em></h2>
-      <p class="sub" data-a="sobe" style="--d:2">Arraste o modelo ao lado para girar o stand e aproxime com a roda do mouse. Para ver em tamanho real, aponte a câmera do celular para o QR code.</p>
+      <p class="sub" data-a="sobe" style="--d:2">Arraste o modelo ao lado para girar o stand e aproxime com a roda do mouse. Nos botões em cima do stand, troque o texto dos logos entre <b>preto (A)</b> e <b>branco (B)</b> para decidir. Para ver em tamanho real, aponte a câmera do celular para o QR code: ele abre a opção escolhida.</p>
       <ol class="ar-passos" data-a="sobe" style="--d:3">
         <li><b>1</b><span>Aponte a câmera do celular para o QR code.</span></li>
         <li><b>2</b><span>Toque em <em>Ver no meu espaço</em> e aponte para o chão.</span></li>
@@ -277,12 +278,16 @@ if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSea
       <a class="botao seta ar-cel" href="https://projetos.75lab.com.br/ar/ngv-stand-conexao-farma/" target="_blank" rel="noopener">Ver no meu espaço</a>
     </div>
     <div class="visor" data-a="zoom" style="--d:2">
+      <div class="ar-op" role="group" aria-label="Texto dos logos no anel">
+        <button type="button" class="on" aria-pressed="true" data-op="preto"><img src="assets/ar/logo-preto.webp" alt=""><span><b>A · Texto preto</b><small>padrão da marca</small></span></button>
+        <button type="button" aria-pressed="false" data-op="branco"><img src="assets/ar/logo-branco.webp" alt=""><span><b>B · Texto branco</b><small>versão negativa</small></span></button>
+      </div>
       <img class="mv-poster" src="assets/ar/poster.webp" alt="Stand NGV Ecossistema em 3D">
-      <model-viewer class="mv" id="mvAr" data-src="https://projetos.75lab.com.br/ar/ngv-stand-conexao-farma/display.glb?v=9" data-ios="https://projetos.75lab.com.br/ar/ngv-stand-conexao-farma/display.usdz?v=9" poster="assets/ar/poster.webp" alt="Stand NGV Ecossistema em 3D" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="10deg" interaction-prompt="none" camera-orbit="-25deg 68deg auto" min-camera-orbit="auto 20deg auto" max-camera-orbit="auto 88deg auto" shadow-intensity="0.8" shadow-softness="1" environment-image="neutral" exposure="1" tone-mapping="none" ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto"></model-viewer>
+      <model-viewer class="mv" id="mvAr" data-src="https://projetos.75lab.com.br/ar/ngv-stand-conexao-farma/display.glb?v=9" data-ios="https://projetos.75lab.com.br/ar/ngv-stand-conexao-farma/display.usdz?v=9" data-src-b="https://projetos.75lab.com.br/ar/ngv-stand-conexao-farma/display-b.glb?v=9" data-ios-b="https://projetos.75lab.com.br/ar/ngv-stand-conexao-farma/display-b.usdz?v=9" poster="assets/ar/poster.webp" alt="Stand NGV Ecossistema em 3D" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="10deg" interaction-prompt="none" camera-orbit="-25deg 68deg auto" min-camera-orbit="auto 20deg auto" max-camera-orbit="auto 88deg auto" shadow-intensity="0.8" shadow-softness="1" environment-image="neutral" exposure="1" tone-mapping="none" ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto"></model-viewer>
       <a class="qr-ar" href="https://projetos.75lab.com.br/ar/ngv-stand-conexao-farma/" target="_blank" rel="noopener"><img src="assets/qr/ngv-stand.png" alt="QR code para abrir o stand em realidade aumentada"><b>Aponte o celular<br>e veja em tamanho real</b></a>
       <span class="cta"><svg class="ico"><use href="#i-mao"/></svg>Arraste para girar</span>
     </div>
-    <aside class="roteiro" hidden>Agora o stand em 3D. Aqui na tela dá para girar e aproximar, para ver de qualquer ângulo. E para ver no tamanho real, é só apontar a câmera do celular para o QR code: abre a página do stand, toca em ver no meu espaço, aponta para o chão e o stand aparece em 8 por 5 metros. Com dois dedos ele diminui e vira uma maquete em cima da mesa. Na página também dá para trocar o texto dos logos entre preto e branco.</aside>
+    <aside class="roteiro" hidden>Agora o stand em 3D. Aqui na tela dá para girar e aproximar, para ver de qualquer ângulo. E para ver no tamanho real, é só apontar a câmera do celular para o QR code: abre a página do stand, toca em ver no meu espaço, aponta para o chão e o stand aparece em 8 por 5 metros. Com dois dedos ele diminui e vira uma maquete em cima da mesa. E aqui em cima do stand estão as duas opções de texto dos logos, preto e branco: dá para trocar, girar e comparar antes de decidir. O QR code abre no celular a opção que estiver escolhida.</aside>
   </section>
   <!-- 16 · encerramento: obrigado, frase de impacto e o logo grande da 75 LAB -->
   <section class="tela escuro v obrigado" data-parte="3" data-titulo="Obrigado" data-capitulo="3 · Em 3D">
@@ -314,6 +319,6 @@ if(n&&n!==v&&new URLSearchParams(location.search).get('v')!==n){var q=new URLSea
 </div></div>
 <div id="caixa" role="dialog" aria-label="Imagem ampliada"><button class="fechar">Fechar</button><img id="cxImg" alt=""></div>
 <div id="cursor"></div><div id="anel"></div>
-<script src="assets/deck.js?v=20261209190146"></script>
+<script src="assets/deck.js?v=20261210062424"></script>
 </body>
 </html>
