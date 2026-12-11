@@ -489,18 +489,6 @@ html.pdf .s-ar .visor .cta{display:none}
 .alt-cab{position:absolute;left:96px;top:104px;z-index:2}
 .alt-cab h2{font-size:40px;line-height:1.05;margin-top:8px}
 
-/* (10/12) 3D: botões texto preto (A) e texto branco (B), em cima do stand, para a decisão */
-.s-ar .ar-op{position:absolute;left:16px;top:16px;z-index:3;display:flex;gap:10px}
-.s-ar .ar-op button{display:flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.25);color:#fff;cursor:pointer;text-align:left;font:inherit}
-.s-ar .ar-op button img{width:40px;height:50px;object-fit:cover;display:block}
-.s-ar .ar-op button b{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
-.s-ar .ar-op button small{display:block;font-size:12px;opacity:.7;margin-top:2px}
-.s-ar .ar-op button:hover{border-color:rgba(255,255,255,.6)}
-.s-ar .ar-op button.on{background:#fff;color:var(--ink);border-color:var(--am);box-shadow:5px 5px 0 var(--vm)}
-html.pdf .s-ar .ar-op{display:none}
-.op-3d{position:absolute;right:96px;top:150px;z-index:2;color:#fff}
-html.pdf .op-3d{display:none}
-.cel .op-3d{position:relative;right:auto;top:auto;margin:0 20px 12px;align-self:flex-start}
 
 /* ===== celular: telas empilhadas, sem escala e sem rolagem lateral ===== */
 html.cel,html.cel body{height:auto;overflow-x:hidden;overflow-y:auto;background:var(--ink)}
@@ -552,6 +540,3 @@ html.cel,html.cel body{height:auto;overflow-x:hidden;overflow-y:auto;background:
 .cel .alt-cab{position:relative;left:auto;top:auto;padding:24px 20px 12px}
 
 .cel .amb-f:has(img[src*="deposito-tomadas"]){aspect-ratio:1010/1080}
-.cel .s-ar .ar-op{left:10px;right:10px;top:10px;gap:8px}
-.cel .s-ar .ar-op button{flex:1;padding:4px 8px 4px 4px}
-.cel .s-ar .ar-op button img{width:32px;height:40px}

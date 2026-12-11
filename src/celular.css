@@ -49,6 +49,3 @@ html.cel,html.cel body{height:auto;overflow-x:hidden;overflow-y:auto;background:
 .cel .alt-cab{position:relative;left:auto;top:auto;padding:24px 20px 12px}
 
 .cel .amb-f:has(img[src*="deposito-tomadas"]){aspect-ratio:1010/1080}
-.cel .s-ar .ar-op{left:10px;right:10px;top:10px;gap:8px}
-.cel .s-ar .ar-op button{flex:1;padding:4px 8px 4px 4px}
-.cel .s-ar .ar-op button img{width:32px;height:40px}
